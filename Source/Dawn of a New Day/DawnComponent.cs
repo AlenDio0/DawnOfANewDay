@@ -1,9 +1,8 @@
-﻿using DawnNewDay.Compatibility;
-using DawnNewDay.Utils;
-using Microsoft.SqlServer.Server;
+﻿using DawnNewDay.Utils;
 using RimWorld;
 using System;
 using System.Collections.Generic;
+using System.Diagnostics;
 using System.Linq;
 using System.Text.RegularExpressions;
 using UnityEngine;
@@ -111,6 +110,9 @@ namespace DawnNewDay
             if (!m_DisplayActive)
                 return;
 
+            if (Event.current.type != EventType.Repaint)
+                return;
+
             var settings = DawnMod.Settings;
 
             if (settings.ScreenshotMode && Find.ScreenshotModeHandler.Active)
@@ -195,7 +197,7 @@ namespace DawnNewDay
                 if (widget is DawnText text)
                 {
                     string labelText = context.FormatText(text.Format, i, settings.Scale);
-                    m_CachedLabels.Add(text, (labelText, text.LabelTextToOutline(labelText)));
+                    m_CachedLabels.Add(text, (labelText, DawnText.LabelTextToOutline(labelText)));
                 }
             }
 

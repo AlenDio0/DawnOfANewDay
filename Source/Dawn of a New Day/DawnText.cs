@@ -2,6 +2,7 @@
 using DawnNewDay.Dialogs;
 using DawnNewDay.Utils;
 using System;
+using System.Collections.Generic;
 using System.Linq;
 using System.Text.RegularExpressions;
 using UnityEngine;
@@ -27,7 +28,7 @@ namespace DawnNewDay
         public Color OutlineColor = Color.black;
 
         private static readonly Regex m_WholeColorTagRegex = new(@"</?color[^<>]*>", RegexOptions.Compiled | RegexOptions.IgnoreCase);
-        private static readonly Vector2[] m_OutlineOffsets =
+        private static readonly Vector2[] m_OutlineDirections =
         [
             new(-1, -1), new(0, -1), new(1, -1),
             new(-1, 0), new(1, 0),
@@ -111,7 +112,7 @@ namespace DawnNewDay
                 }
 
                 FontSize = Mathf.CeilToInt(listing.SliderLabeled($"{DawnTranslation.Label_FontSize} ({FontSize})", FontSize, 0f, 256f, 0.35f));
-                OutlineThickness = SettingsHelper.SnapToStep(listing.SliderLabeled($"{DawnTranslation.Label_OutlineThickness} ({OutlineThickness})", OutlineThickness, 0f, 3f, 0.35f), 0.25f);
+                OutlineThickness = SettingsHelper.SnapToStep(listing.SliderLabeled($"{DawnTranslation.Label_OutlineThickness} ({OutlineThickness})", OutlineThickness, 0f, 1.5f, 0.35f), 0.25f);
 
                 listing.CheckboxLabeled(DawnTranslation.Label_Bold, ref Bold);
                 listing.CheckboxLabeled(DawnTranslation.Label_Italic, ref Italic);
@@ -138,13 +139,19 @@ namespace DawnNewDay
         private void DrawOutline(Rect rect, string text, float scale)
         {
             float scaledThickness = OutlineThickness * scale;
+            bool useInnerOutline = scaledThickness > 2f;
+
+            void DrawOutlineText(Vector2 offset) => GUI.Label(new Rect(rect.position + offset, rect.size), text, TextGUIStyle);
 
             SettingsHelper.WithContentColor(OutlineColor, delegate
             {
-                foreach (Vector2 direction in m_OutlineOffsets)
+                foreach (Vector2 direction in m_OutlineDirections)
                 {
                     Vector2 offset = scaledThickness * direction;
-                    GUI.Label(new Rect(rect.position + offset, rect.size), text, TextGUIStyle);
+                    DrawOutlineText(offset);
+
+                    if (useInnerOutline)
+                        DrawOutlineText(offset / 2f);
                 }
             });
         }
@@ -184,7 +191,7 @@ namespace DawnNewDay
             }
         }
 
-        public string LabelTextToOutline(string text) => m_WholeColorTagRegex.Replace(text, "");
+        public static string LabelTextToOutline(string text) => m_WholeColorTagRegex.Replace(text, "");
 
         public Vector2 CalcSize(string text)
         {
