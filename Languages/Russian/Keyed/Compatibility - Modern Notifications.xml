@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+	<!-- Compatibility - Modern Notifications Section-->
+
+	<!-- INCOMPLETE -->
+	<!-- INCOMPLETE -->
+	<!-- INCOMPLETE -->
+
+	<DawnNewDay.Compatibility.ModernNotifications.ExcludeOccasions>Исключить из событий</DawnNewDay.Compatibility.ModernNotifications.ExcludeOccasions>
+
+	<DawnNewDay.Compatibility.ModernNotifications.Presets.ReminderRemainWithSeverityColor>Напоминание — формат Majora's Mask с цветом важности</DawnNewDay.Compatibility.ModernNotifications.Presets.ReminderRemainWithSeverityColor>
+	<DawnNewDay.Compatibility.ModernNotifications.Presets.ReminderRemainWithTimeColor>Напоминание — формат Majora's Mask с цветом времени</DawnNewDay.Compatibility.ModernNotifications.Presets.ReminderRemainWithTimeColor>
+	<DawnNewDay.Compatibility.ModernNotifications.Presets.OccasionRemainWithTimeColor>Событие — формат Majora's Mask с цветом времени</DawnNewDay.Compatibility.ModernNotifications.Presets.OccasionRemainWithTimeColor>
+	<DawnNewDay.Compatibility.ModernNotifications.Presets.ReminderTextFormat>Формат текста напоминания по умолчанию</DawnNewDay.Compatibility.ModernNotifications.Presets.ReminderTextFormat>
+	<DawnNewDay.Compatibility.ModernNotifications.Presets.OccasionTextFormat>Формат текста события по умолчанию</DawnNewDay.Compatibility.ModernNotifications.Presets.OccasionTextFormat>
+
+	<DawnNewDay.Compatibility.ModernNotifications.Tokens.REMINDER_TITLE>Напоминание — Заголовок [напр. Судный день]</DawnNewDay.Compatibility.ModernNotifications.Tokens.REMINDER_TITLE>
+	<DawnNewDay.Compatibility.ModernNotifications.Tokens.REMINDER_MESSAGE>Напоминание — Сообщение</DawnNewDay.Compatibility.ModernNotifications.Tokens.REMINDER_MESSAGE>
+	<DawnNewDay.Compatibility.ModernNotifications.Tokens.REMINDER_DAY_YEAR>Напоминание — День относительно года [напр. 14, 48]</DawnNewDay.Compatibility.ModernNotifications.Tokens.REMINDER_DAY_YEAR>
+
+	<DawnNewDay.Compatibility.ModernNotifications.Tokens.REMINDER_SEVERITY_COLOR>Напоминание — Цвет важности в Hex [напр. #RRGGBB] - цветной текст</DawnNewDay.Compatibility.ModernNotifications.Tokens.REMINDER_SEVERITY_COLOR>
+	<DawnNewDay.Compatibility.ModernNotifications.Tokens.REMINDER_REMAINING>Напоминание — Динамическое оставшееся время [напр. 72ч, 4 дня, 1 год]</DawnNewDay.Compatibility.ModernNotifications.Tokens.REMINDER_REMAINING>
+	<DawnNewDay.Compatibility.ModernNotifications.Tokens.REMINDER_REMAINING_DAY>Напоминание — Оставшееся время в днях [напр. 1, 24, 19]</DawnNewDay.Compatibility.ModernNotifications.Tokens.REMINDER_REMAINING_DAY>
+	<DawnNewDay.Compatibility.ModernNotifications.Tokens.REMINDER_REMAINING_HOUR>Напоминание — Оставшееся время в часах [напр. 16, 24]</DawnNewDay.Compatibility.ModernNotifications.Tokens.REMINDER_REMAINING_HOUR>
+
+	<DawnNewDay.Compatibility.ModernNotifications.Tokens.OCCASION_CATEGORY>Событие — Категория [напр. Веха, День рождения]</DawnNewDay.Compatibility.ModernNotifications.Tokens.OCCASION_CATEGORY>
+	<DawnNewDay.Compatibility.ModernNotifications.Tokens.OCCASION_LABEL>Событие — Метка</DawnNewDay.Compatibility.ModernNotifications.Tokens.OCCASION_LABEL>
+	<DawnNewDay.Compatibility.ModernNotifications.Tokens.OCCASION_DETAIL>Событие — Подробности</DawnNewDay.Compatibility.ModernNotifications.Tokens.OCCASION_DETAIL>
+	<DawnNewDay.Compatibility.ModernNotifications.Tokens.OCCASION_DAY_YEAR>Событие — День относительно года [напр. 14, 48]</DawnNewDay.Compatibility.ModernNotifications.Tokens.OCCASION_DAY_YEAR>
+
+	<DawnNewDay.Compatibility.ModernNotifications.Tokens.REMINDER_REMAINING_COLOR>Напоминание — Цвет оставшегося времени в Hex [напр. #RRGGBB] - цветной текст</DawnNewDay.Compatibility.ModernNotifications.Tokens.REMINDER_REMAINING_COLOR>
+
+	<DawnNewDay.Compatibility.ModernNotifications.Tokens.OCCASION_REMAINING>Событие — Динамическое оставшееся время [напр. 72ч, 4 дня, 1 год]</DawnNewDay.Compatibility.ModernNotifications.Tokens.OCCASION_REMAINING>
+	<DawnNewDay.Compatibility.ModernNotifications.Tokens.OCCASION_REMAINING_DAY>Событие — Оставшееся время в днях [напр. 1, 24, 19]</DawnNewDay.Compatibility.ModernNotifications.Tokens.OCCASION_REMAINING_DAY>
+	<DawnNewDay.Compatibility.ModernNotifications.Tokens.OCCASION_REMAINING_HOUR>Событие — Оставшееся время в часах [напр. 16, 24]</DawnNewDay.Compatibility.ModernNotifications.Tokens.OCCASION_REMAINING_HOUR>
+
+	<DawnNewDay.Compatibility.ModernNotifications.Tokens.OCCASION_REMAINING_COLOR>Событие — Цвет оставшегося времени в Hex [напр. #RRGGBB] - цветной текст</DawnNewDay.Compatibility.ModernNotifications.Tokens.OCCASION_REMAINING_COLOR>
+
+</LanguageData>

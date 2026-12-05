@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+	<!-- Format Section -->
+	<DawnNewDay.Format.TextFormat>Text Format</DawnNewDay.Format.TextFormat>
+	
+	<DawnNewDay.Format.UpperTextFormat>上方文本</DawnNewDay.Format.UpperTextFormat>
+	<DawnNewDay.Format.BottomTextFormat>下方文本</DawnNewDay.Format.BottomTextFormat>
+	<DawnNewDay.Format.SubtitleTextFormat>子标题文本</DawnNewDay.Format.SubtitleTextFormat>
+
+
+	<DawnNewDay.Format.Presets.Title>查看标签格式预设</DawnNewDay.Format.Presets.Title>
+
+	<DawnNewDay.Format.Presets.DayAndHour>天数和时间 [eg. DAY 5 06:00]</DawnNewDay.Format.Presets.DayAndHour>
+	
+	<!-- INCOMPLETE -->
+	<!-- INCOMPLETE -->
+	<!-- INCOMPLETE -->
+
+	<DawnNewDay.Format.Presets.Date>日期 [eg. 2st of Jugust, 5500]</DawnNewDay.Format.Presets.Date>
+	<DawnNewDay.Format.Presets.TemperatureWithColor>温度属性，并进行着色。 [如：-10C -> 冷着色, 50C -> 暖着色]</DawnNewDay.Format.Presets.TemperatureWithColor>
+	<DawnNewDay.Format.Presets.SomewherePlace>地点预设 [eg. Tilpaia Y5521, somewhere in the 沙漠]</DawnNewDay.Format.Presets.SomewherePlace>
+	<DawnNewDay.Format.Presets.UpperFormatDefault>初始字段（上方文本）</DawnNewDay.Format.Presets.UpperFormatDefault>
+	<DawnNewDay.Format.Presets.BottomFormatDefault>初始字段（下方文本）</DawnNewDay.Format.Presets.BottomFormatDefault>
+	<DawnNewDay.Format.Presets.SubtitleFormatDefault>初始字段（子标题文本）</DawnNewDay.Format.Presets.SubtitleFormatDefault>
+
+	<DawnNewDay.Format.Tokens.Title>标签格式 提示</DawnNewDay.Format.Tokens.Title>
+
+	<DawnNewDay.Format.Tokens.DAY_SETTLE>相对于定居日的天数</DawnNewDay.Format.Tokens.DAY_SETTLE>
+	<DawnNewDay.Format.Tokens.DAY_QUADRUM>相对于当前象的经过天数 (原版15天循环) [如：3, 12]</DawnNewDay.Format.Tokens.DAY_QUADRUM>
+	<DawnNewDay.Format.Tokens.DAY_QUADRUM_ORDINAL>相对于当前当前象的天数 (序数词版本，仅限英文)  [如：3th, 12rd]</DawnNewDay.Format.Tokens.DAY_QUADRUM_ORDINAL>
+	<DawnNewDay.Format.Tokens.DAY_SEASON>相对于当前季节的天数 (换季时重置计数)</DawnNewDay.Format.Tokens.DAY_SEASON>
+	<DawnNewDay.Format.Tokens.DAY_YEAR>相对于当前年份的天数 (原版60天一循环)</DawnNewDay.Format.Tokens.DAY_YEAR>
+
+	<DawnNewDay.Format.Tokens.YEAR>完整年份 [如：5502]</DawnNewDay.Format.Tokens.YEAR>
+	<DawnNewDay.Format.Tokens.YEAR_D2>短位年份 [如：02]</DawnNewDay.Format.Tokens.YEAR_D2>
+
+	<DawnNewDay.Format.Tokens.QUADRUM>当前象 [如：茶象]</DawnNewDay.Format.Tokens.QUADRUM>
+	<DawnNewDay.Format.Tokens.SEASON>季节 [如：春季]</DawnNewDay.Format.Tokens.SEASON>
+
+	<DawnNewDay.Format.Tokens.HOUR>时间 [如：6, 12]</DawnNewDay.Format.Tokens.HOUR>
+	<DawnNewDay.Format.Tokens.HOUR_D2>完整时间 [如：06, 12]</DawnNewDay.Format.Tokens.HOUR_D2>
+
+	<!-- INCOMPLETE -->
+	<!-- INCOMPLETE -->
+	<!-- INCOMPLETE -->
+
+	<DawnNewDay.Format.Tokens.WEATHER>天气 [如：晴]</DawnNewDay.Format.Tokens.WEATHER>
+
+	<DawnNewDay.Format.Tokens.TEMPERATURE>温度 [如：23.3C, 281.1K, 44.7F]</DawnNewDay.Format.Tokens.TEMPERATURE>
+	<DawnNewDay.Format.Tokens.TEMPERATURE_COLOR>温度 HEX色号 [如：#RRGGBB] -  富文本颜色标签</DawnNewDay.Format.Tokens.TEMPERATURE_COLOR>
+
+	<DawnNewDay.Format.Tokens.WORLD>世界名称 [如：Bortze Carzan]</DawnNewDay.Format.Tokens.WORLD>
+	<DawnNewDay.Format.Tokens.BIOME>生物群落类型 [如：冻土苔原]</DawnNewDay.Format.Tokens.BIOME>
+	<DawnNewDay.Format.Tokens.TERRAIN>地形类型 [如：山地]</DawnNewDay.Format.Tokens.TERRAIN>
+
+	<DawnNewDay.Format.Tokens.ELEVATION>地形海拔 [如：1214m]</DawnNewDay.Format.Tokens.ELEVATION>
+	<DawnNewDay.Format.Tokens.ELEVATION_KM>地形海拔(千米) [如：1.21km]</DawnNewDay.Format.Tokens.ELEVATION_KM>
+
+	<DawnNewDay.Format.Tokens.POLLUTION>污染百分比 [如：69.1%]</DawnNewDay.Format.Tokens.POLLUTION>
+
+	<DawnNewDay.Format.Tokens.CONDITION>游戏事件/环境 [如：太阳耀斑, 有毒尘埃]</DawnNewDay.Format.Tokens.CONDITION>
+
+	<DawnNewDay.Format.Tokens.FACTION>派系名称 [如：王国/帝国]</DawnNewDay.Format.Tokens.FACTION>
+	<DawnNewDay.Format.Tokens.SETTLEMENT>定居点名称 [如：Troy, Rome]</DawnNewDay.Format.Tokens.SETTLEMENT>
+
+	<!-- INCOMPLETE -->
+	<!-- INCOMPLETE -->
+	<!-- INCOMPLETE -->
+
+	<DawnNewDay.Format.Operators.Addition>格式/数值加法运算符 [例：{DAY_SETTLE + OFFSET_HERE}]</DawnNewDay.Format.Operators.Addition>
+	<DawnNewDay.Format.Operators.Subtraction>格式/数值减法运算符 [例：{YEAR - OFFSET_HERE}]</DawnNewDay.Format.Operators.Subtraction>
+	<DawnNewDay.Format.Operators.Multiplication>格式/数值乘法运算符 [例：{2 * ELEVATION}]</DawnNewDay.Format.Operators.Multiplication>
+	<DawnNewDay.Format.Operators.Division>格式/数值除法运算符 [例：{FONTSIZE / 2}]</DawnNewDay.Format.Operators.Division>
+
+	<!-- INCOMPLETE -->
+	<!-- INCOMPLETE -->
+	<!-- INCOMPLETE -->
+
+	<DawnNewDay.Format.RichText.Title>富文本格式 提示</DawnNewDay.Format.RichText.Title>
+
+	<DawnNewDay.Format.RichText.Color>改变文本颜色(标准色) ，变量{COLOR_HERE]选项：RED, blue，等等...</DawnNewDay.Format.RichText.Color>
+	<DawnNewDay.Format.RichText.ColorRGB>改变文本颜色(RGB) ，变量{RRGGBB_HERE}示例：FF00FF, a0a0a0</DawnNewDay.Format.RichText.ColorRGB>
+	<DawnNewDay.Format.RichText.ColorRGBA>改变文本颜色(RGBA)，变量{RRGGBBAA_HERE}示例：FF00FFA0, a0a0a0ff</DawnNewDay.Format.RichText.ColorRGBA>
+
+	<DawnNewDay.Format.RichText.Bold>添加粗体格式</DawnNewDay.Format.RichText.Bold>
+	<DawnNewDay.Format.RichText.Italic>添加斜体格式</DawnNewDay.Format.RichText.Italic>
+	<DawnNewDay.Format.RichText.FontSize>改变文本大小</DawnNewDay.Format.RichText.FontSize>
+
+	<DawnNewDay.Format.RichText.TitleCase>强制仅首字母大写（仅限英文，下同） [如：fORt zaNCudo -> Fort Zancudo]</DawnNewDay.Format.RichText.TitleCase>
+	<DawnNewDay.Format.RichText.Upper>强制所有文本大写 [如：Aprimay -> APRIMAY]</DawnNewDay.Format.RichText.Upper>
+	<DawnNewDay.Format.RichText.Lower>强制所有文本小写 [如：Spring -> spring]</DawnNewDay.Format.RichText.Lower>
+
+	<!-- INCOMPLETE -->
+	<!-- INCOMPLETE -->
+	<!-- INCOMPLETE -->
+
+</LanguageData>

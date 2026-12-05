@@ -24,13 +24,13 @@ namespace DawnNewDay
 
         public void DoContents(Listing_Standard listing)
         {
-            WidthPercentage = Mathf.Ceil(listing.SliderLabeled($"{DawnTranslation.Label_WidthPercentage} ({WidthPercentage}%)", WidthPercentage, 0f, 100f, 0.25f));
-            Thickness = Mathf.Ceil(listing.SliderLabeled($"{DawnTranslation.Label_Thickness} ({Thickness} px)", Thickness, 0f, 20f, 0.25f));
-            Padding = Mathf.Ceil(listing.SliderLabeled($"{DawnTranslation.Label_Padding} ({Padding} px)", Padding, 0f, 100f, 0.25f));
+            WidthPercentage = Mathf.Ceil(listing.SliderLabeled($"{DawnTranslation.OverlayWidget.Separator.WidthPercentage} ({WidthPercentage}%)", WidthPercentage, 0f, 100f, 0.25f));
+            Thickness = Mathf.Ceil(listing.SliderLabeled($"{DawnTranslation.OverlayWidget.Separator.Thickness} ({Thickness} px)", Thickness, 0f, 20f, 0.25f));
+            Padding = Mathf.Ceil(listing.SliderLabeled($"{DawnTranslation.OverlayWidget.Separator.Padding} ({Padding} px)", Padding, 0f, 100f, 0.25f));
 
             listing.Gap();
 
-            listing.LabeledRadioColorPresets(ref Color, DawnTranslation.Label_Color);
+            listing.LabeledRadioColorPresets(ref Color, DawnTranslation.OverlayWidget.Separator.Color);
         }
 
         public void Draw(Rect rect, float alpha = 1f) => Widgets.DrawBoxSolid(rect, Color.WithAlpha(alpha));

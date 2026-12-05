@@ -2,11 +2,11 @@
 <LanguageData>
 
   <!-- Header -->
-  <DawnNewDay.Label_Enabled>Включено</DawnNewDay.Label_Enabled>
-  <DawnNewDay.Label_ScreenshotMode>Режим скриншота</DawnNewDay.Label_ScreenshotMode>
+  <DawnNewDay.Header.Enabled>Включено</DawnNewDay.Header.Enabled>
+  <DawnNewDay.Header.ScreenshotMode>Режим скриншота</DawnNewDay.Header.ScreenshotMode>
 
-  <DawnNewDay.Label_ShowExample>Показать пример</DawnNewDay.Label_ShowExample>
-  <DawnNewDay.Message_ShowExample>Пример '{0}' будет показан при первой возможности.</DawnNewDay.Message_ShowExample>
+  <DawnNewDay.Header.ShowExample>Показать пример</DawnNewDay.Header.ShowExample>
+  <DawnNewDay.Header.ShowExampleMessage>Пример '{0}' будет показан при первой возможности.</DawnNewDay.Header.ShowExampleMessage>
 
   <!-- Appearance Section -->
   <DawnNewDay.Section_Appearance>Внешний вид</DawnNewDay.Section_Appearance>

@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+	<!-- Misc -->
+
+	<!-- INCOMPLETE -->
+	<!-- INCOMPLETE -->
+	<!-- INCOMPLETE -->
+
+	<!-- Header -->
+	<DawnNewDay.Header.Enabled>启用功能</DawnNewDay.Header.Enabled>
+	
+	<DawnNewDay.Header.ScreenshotMode>截图模式时隐藏</DawnNewDay.Header.ScreenshotMode>
+	
+	<DawnNewDay.Header.ShowExample>弹出示例</DawnNewDay.Header.ShowExample>
+	<DawnNewDay.Header.ShowExampleMessage>解除暂停后的下一帧开始显示示例。({0})</DawnNewDay.Header.ShowExampleMessage>
+
+	<!-- Appearance Section -->
+	<DawnNewDay.Appearance.Title>外观...</DawnNewDay.Appearance.Title>
+
+	<DawnNewDay.Appearance.ShowHighlight>高亮背景</DawnNewDay.Appearance.ShowHighlight>
+	<DawnNewDay.Appearance.Scale>大小倍率</DawnNewDay.Appearance.Scale>
+	<DawnNewDay.Appearance.Offset>偏移</DawnNewDay.Appearance.Offset>
+
+	<DawnNewDay.Appearance.OffsetPresets.Title>偏移预设</DawnNewDay.Appearance.OffsetPresets.Title>
+
+	<DawnNewDay.Appearance.OffsetPresets.MiddleTop>(中上) ↑</DawnNewDay.Appearance.OffsetPresets.MiddleTop>
+	<DawnNewDay.Appearance.OffsetPresets.MiddleBottom>(中下) ↓</DawnNewDay.Appearance.OffsetPresets.MiddleBottom>
+	<DawnNewDay.Appearance.OffsetPresets.MiddleMiddle>(正中) ▪</DawnNewDay.Appearance.OffsetPresets.MiddleMiddle>
+	<DawnNewDay.Appearance.OffsetPresets.LeftMiddle>(左中) ←</DawnNewDay.Appearance.OffsetPresets.LeftMiddle>
+	<DawnNewDay.Appearance.OffsetPresets.RightMiddle>(右中) →</DawnNewDay.Appearance.OffsetPresets.RightMiddle>
+	<DawnNewDay.Appearance.OffsetPresets.LeftTop>(左上角) ↖</DawnNewDay.Appearance.OffsetPresets.LeftTop>
+	<DawnNewDay.Appearance.OffsetPresets.RightTop>(右上角) ↗</DawnNewDay.Appearance.OffsetPresets.RightTop>
+	<DawnNewDay.Appearance.OffsetPresets.LeftBottom>(左下角) ↙</DawnNewDay.Appearance.OffsetPresets.LeftBottom>
+	<DawnNewDay.Appearance.OffsetPresets.RightBottom>(右下角) ↘</DawnNewDay.Appearance.OffsetPresets.RightBottom>
+	
+	<!-- Duration Section -->
+	<DawnNewDay.Duration.Title>持续时间...</DawnNewDay.Duration.Title>
+
+	<DawnNewDay.Duration.Display>总计时长</DawnNewDay.Duration.Display>
+	<DawnNewDay.Duration.FadeIn>淡入动画时长</DawnNewDay.Duration.FadeIn>
+	<DawnNewDay.Duration.FadeOut>淡出动画时长</DawnNewDay.Duration.FadeOut>
+
+	<!-- Overlay Widget Section -->
+
+	<!-- INCOMPLETE -->
+	<!-- INCOMPLETE -->
+	<!-- INCOMPLETE -->
+
+	<DawnNewDay.OverlayWidget.Text.Title>文本</DawnNewDay.OverlayWidget.Text.Title>
+
+	<DawnNewDay.OverlayWidget.Text.DefaultFont>游戏原版字体</DawnNewDay.OverlayWidget.Text.DefaultFont>
+	<DawnNewDay.OverlayWidget.Text.FontFamily>选择字体族...</DawnNewDay.OverlayWidget.Text.FontFamily>
+	<DawnNewDay.OverlayWidget.Text.FontSize>字体大小</DawnNewDay.OverlayWidget.Text.FontSize>
+	<DawnNewDay.OverlayWidget.Text.Bold>粗体</DawnNewDay.OverlayWidget.Text.Bold>
+	<DawnNewDay.OverlayWidget.Text.Italic>斜体</DawnNewDay.OverlayWidget.Text.Italic>
+	<DawnNewDay.OverlayWidget.Text.Color>文本颜色</DawnNewDay.OverlayWidget.Text.Color>
+	<DawnNewDay.OverlayWidget.Text.OutlineThickness>外描边厚度</DawnNewDay.OverlayWidget.Text.OutlineThickness>
+	<DawnNewDay.OverlayWidget.Text.OutlineColor>外描边颜色</DawnNewDay.OverlayWidget.Text.OutlineColor>
+
+	<!-- INCOMPLETE -->
+	<!-- INCOMPLETE -->
+	<!-- INCOMPLETE -->
+
+	<DawnNewDay.OverlayWidget.Separator.WidthPercentage>划分线长度(百分比)</DawnNewDay.OverlayWidget.Separator.WidthPercentage>
+	<DawnNewDay.OverlayWidget.Separator.Thickness>划分线粗细</DawnNewDay.OverlayWidget.Separator.Thickness>
+	<DawnNewDay.OverlayWidget.Separator.Padding>划分线内边距</DawnNewDay.OverlayWidget.Separator.Padding>
+	<DawnNewDay.OverlayWidget.Separator.Color>划分线颜色</DawnNewDay.OverlayWidget.Separator.Color>
+
+	<!-- INCOMPLETE -->
+	<!-- INCOMPLETE -->
+	<!-- INCOMPLETE -->
+
+	<!-- Sound Section -->
+	<DawnNewDay.Sound.Title>声音...</DawnNewDay.Sound.Title>
+
+	<DawnNewDay.Sound.Enabled>启用功能</DawnNewDay.Sound.Enabled>
+	<DawnNewDay.Sound.Choose>选择音效</DawnNewDay.Sound.Choose>
+	<DawnNewDay.Sound.Volume>音效音量</DawnNewDay.Sound.Volume>
+	<DawnNewDay.Sound.Pitch>音调偏移</DawnNewDay.Sound.Pitch>
+
+	<!-- Extra Section -->
+	<DawnNewDay.Extra.Title>额外...</DawnNewDay.Extra.Title>
+
+	<DawnNewDay.Extra.StartsAtZero>从0计数</DawnNewDay.Extra.StartsAtZero>
+
+	<!-- INCOMPLETE -->
+	<!-- INCOMPLETE -->
+	<!-- INCOMPLETE -->
+
+	<DawnNewDay.Extra.ShowEveryXDays>显示间隔(天)</DawnNewDay.Extra.ShowEveryXDays>
+
+	<!-- INCOMPLETE -->
+	<!-- INCOMPLETE -->
+	<!-- INCOMPLETE -->
+
+	<DawnNewDay.Extra.TriggerHour>触发时间</DawnNewDay.Extra.TriggerHour>
+
+	<!-- INCOMPLETE -->
+	<!-- INCOMPLETE -->
+	<!-- INCOMPLETE -->
+
+	<DawnNewDay.Extra.SilentFormatError>Silent Format Error</DawnNewDay.Extra.SilentFormatError>
+
+	<!-- INCOMPLETE -->
+	<!-- INCOMPLETE -->
+	<!-- INCOMPLETE -->
+
+	<!-- Compatibility Section -->
+	<DawnNewDay.Compatibility.Title>mod兼容...</DawnNewDay.Compatibility.Title>
+
+	<DawnNewDay.Compatibility.ModIncompatibility>此mod当前未启用，或者该mod当前版本与rimworld版本/本mod版本不对应。</DawnNewDay.Compatibility.ModIncompatibility>
+
+</LanguageData>

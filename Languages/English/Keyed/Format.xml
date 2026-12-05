@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+	<!-- Format Section -->
+	<DawnNewDay.Format.TextFormat>Text Format</DawnNewDay.Format.TextFormat>
+	
+	<DawnNewDay.Format.UpperTextFormat>Upper Text Format</DawnNewDay.Format.UpperTextFormat>
+	<DawnNewDay.Format.BottomTextFormat>Bottom Text Format</DawnNewDay.Format.BottomTextFormat>
+	<DawnNewDay.Format.SubtitleTextFormat>Subtitle Text Format</DawnNewDay.Format.SubtitleTextFormat>
+
+
+	<DawnNewDay.Format.Presets.Title>Format Presets</DawnNewDay.Format.Presets.Title>
+
+	<DawnNewDay.Format.Presets.DayAndHour>Day and Hour [eg. DAY 5 06:00]</DawnNewDay.Format.Presets.DayAndHour>
+	<DawnNewDay.Format.Presets.Hour12Meridiem>12-Hour format with meridiem [eg. 08:00 AM]</DawnNewDay.Format.Presets.Hour12Meridiem>
+	<DawnNewDay.Format.Presets.Date>Date [eg. 2st of Jugust, 5500]</DawnNewDay.Format.Presets.Date>
+	<DawnNewDay.Format.Presets.TemperatureWithColor>Temperature with color [eg. -10C -> Ice, 50C -> Orange]</DawnNewDay.Format.Presets.TemperatureWithColor>
+	<DawnNewDay.Format.Presets.SomewherePlace>Somewhere place [eg. Tilpaia Y5521, somewhere in the desert]</DawnNewDay.Format.Presets.SomewherePlace>
+	<DawnNewDay.Format.Presets.UpperFormatDefault>Upper Text Format Default</DawnNewDay.Format.Presets.UpperFormatDefault>
+	<DawnNewDay.Format.Presets.BottomFormatDefault>Bottom Text Format Default</DawnNewDay.Format.Presets.BottomFormatDefault>
+	<DawnNewDay.Format.Presets.SubtitleFormatDefault>Subtitle Text Format Default</DawnNewDay.Format.Presets.SubtitleFormatDefault>
+
+	<DawnNewDay.Format.Tokens.Title>Format Tokens</DawnNewDay.Format.Tokens.Title>
+
+	<DawnNewDay.Format.Tokens.DAY_SETTLE>Day relative to the day the colonist settled</DawnNewDay.Format.Tokens.DAY_SETTLE>
+	<DawnNewDay.Format.Tokens.DAY_QUADRUM>Day relative to the quadrum (From DAY 1 to DAY 15)</DawnNewDay.Format.Tokens.DAY_QUADRUM>
+	<DawnNewDay.Format.Tokens.DAY_QUADRUM_ORDINAL>Day relative to the quadrum (From DAY 1 to DAY 15) [eg. 3rd, 12th]</DawnNewDay.Format.Tokens.DAY_QUADRUM_ORDINAL>
+	<DawnNewDay.Format.Tokens.DAY_SEASON>Day relative to the season</DawnNewDay.Format.Tokens.DAY_SEASON>
+	<DawnNewDay.Format.Tokens.DAY_YEAR>Day relative to the year (From DAY 1 to DAY 60)</DawnNewDay.Format.Tokens.DAY_YEAR>
+
+	<DawnNewDay.Format.Tokens.YEAR>Full Year [eg. 5500]</DawnNewDay.Format.Tokens.YEAR>
+	<DawnNewDay.Format.Tokens.YEAR_D2>2-Digit Year [eg. 00]</DawnNewDay.Format.Tokens.YEAR_D2>
+
+	<DawnNewDay.Format.Tokens.QUADRUM>Quadrum [eg. Aprimay]</DawnNewDay.Format.Tokens.QUADRUM>
+	<DawnNewDay.Format.Tokens.SEASON>Season [eg. Spring]</DawnNewDay.Format.Tokens.SEASON>
+
+	<DawnNewDay.Format.Tokens.HOUR>Hour [eg. 6, 17]</DawnNewDay.Format.Tokens.HOUR>
+	<DawnNewDay.Format.Tokens.HOUR_D2>2-Digit Hour [eg. 04, 23]</DawnNewDay.Format.Tokens.HOUR_D2>
+
+	<DawnNewDay.Format.Tokens.HOUR_12>Hour in 12h format [eg. 3, 12]</DawnNewDay.Format.Tokens.HOUR_12>
+	<DawnNewDay.Format.Tokens.HOUR_12_D2>2-Digit Hour in 12h format [eg. 03, 11]</DawnNewDay.Format.Tokens.HOUR_12_D2>
+	<DawnNewDay.Format.Tokens.HOUR_12_MERIDIEM>Meridiem for the 12h format [AM/PM]</DawnNewDay.Format.Tokens.HOUR_12_MERIDIEM>
+
+	<DawnNewDay.Format.Tokens.WEATHER>Weather [eg. Clear]</DawnNewDay.Format.Tokens.WEATHER>
+
+	<DawnNewDay.Format.Tokens.TEMPERATURE>Temperature [eg. 23.3C, 281.1K, 44.7F]</DawnNewDay.Format.Tokens.TEMPERATURE>
+	<DawnNewDay.Format.Tokens.TEMPERATURE_COLOR>Temperature Color Hex [eg. #RRGGBB] - Color Rich Text</DawnNewDay.Format.Tokens.TEMPERATURE_COLOR>
+
+	<DawnNewDay.Format.Tokens.WORLD>World Name [eg. Bortze Carzan]</DawnNewDay.Format.Tokens.WORLD>
+	<DawnNewDay.Format.Tokens.BIOME>Biome Type [eg. Tundra]</DawnNewDay.Format.Tokens.BIOME>
+	<DawnNewDay.Format.Tokens.TERRAIN>Terrain Type [eg. Small Hills]</DawnNewDay.Format.Tokens.TERRAIN>
+
+	<DawnNewDay.Format.Tokens.ELEVATION>Terrain Elevation [eg. 467m]</DawnNewDay.Format.Tokens.ELEVATION>
+	<DawnNewDay.Format.Tokens.ELEVATION_KM>Terrain Elevation in km [eg. 1.21km]</DawnNewDay.Format.Tokens.ELEVATION_KM>
+
+	<DawnNewDay.Format.Tokens.POLLUTION>Pollution Percentage [eg. 69.1%]</DawnNewDay.Format.Tokens.POLLUTION>
+
+	<DawnNewDay.Format.Tokens.CONDITION>Game Condition [eg. Solar Flare, Toxic Fallout]</DawnNewDay.Format.Tokens.CONDITION>
+
+	<DawnNewDay.Format.Tokens.FACTION>Faction Name [eg. Fordo, Empire]</DawnNewDay.Format.Tokens.FACTION>
+	<DawnNewDay.Format.Tokens.SETTLEMENT>Settlement Name [eg. Troy, Rome]</DawnNewDay.Format.Tokens.SETTLEMENT>
+
+	<DawnNewDay.Format.Tokens.ENDLINE>Ends the text line and starts a new one [eg. Line 1{ENDLINE}Line 2]</DawnNewDay.Format.Tokens.ENDLINE>
+
+	<DawnNewDay.Format.Tokens.FONTSIZE>Font size of the current text</DawnNewDay.Format.Tokens.FONTSIZE>
+
+	<DawnNewDay.Format.Operators.Addition>Addition for formats/values [eg. {DAY_SETTLE + OFFSET_HERE}]</DawnNewDay.Format.Operators.Addition>
+	<DawnNewDay.Format.Operators.Subtraction>Subtraction for format/values [eg. {YEAR - OFFSET_HERE}]</DawnNewDay.Format.Operators.Subtraction>
+	<DawnNewDay.Format.Operators.Multiplication>Multiplication for format/values [eg. {2 * ELEVATION}]</DawnNewDay.Format.Operators.Multiplication>
+	<DawnNewDay.Format.Operators.Division>Divison for format/values [eg. {FONTSIZE / 2}]</DawnNewDay.Format.Operators.Division>
+
+	<DawnNewDay.Format.Operators.Greater>Greater comparation for formats/values [eg. {DAY_QUADRUM ] 15}]</DawnNewDay.Format.Operators.Greater>
+	<DawnNewDay.Format.Operators.Lesser>Lesser comparation for format/values [eg. {TEMPERATURE [ 5}]</DawnNewDay.Format.Operators.Lesser>
+	<DawnNewDay.Format.Operators.Equal>Equal comparation for format/values [eg. {YEAR_D2 = 50}]</DawnNewDay.Format.Operators.Equal>
+	<DawnNewDay.Format.Operators.NotEqual>Not Equal comparation for format/values [eg. {POLLUTION ! 0}]</DawnNewDay.Format.Operators.NotEqual>
+
+	<DawnNewDay.Format.RichText.Title>Rich Text Hints</DawnNewDay.Format.RichText.Title>
+
+	<DawnNewDay.Format.RichText.Color>Changes the text color {COLOR_HERE: [eg. RED, blue]}</DawnNewDay.Format.RichText.Color>
+	<DawnNewDay.Format.RichText.ColorRGB>Changes the text color {RRGGBB_HERE: [eg. FF00FF, a0a0a0]}</DawnNewDay.Format.RichText.ColorRGB>
+	<DawnNewDay.Format.RichText.ColorRGBA>Changes the text color {RRGGBBAA_HERE: [eg. FF00FFA0, a0a0a0ff]}</DawnNewDay.Format.RichText.ColorRGBA>
+
+	<DawnNewDay.Format.RichText.Bold>Adds bold style to the text</DawnNewDay.Format.RichText.Bold>
+	<DawnNewDay.Format.RichText.Italic>Adds italic style to the text</DawnNewDay.Format.RichText.Italic>
+	<DawnNewDay.Format.RichText.FontSize>Changes the font size of the text</DawnNewDay.Format.RichText.FontSize>
+
+	<DawnNewDay.Format.RichText.TitleCase>Capitalizes the first letter of every word [eg. fORt zaNCudo -> Fort Zancudo]</DawnNewDay.Format.RichText.TitleCase>
+	<DawnNewDay.Format.RichText.Upper>Converts all text to uppercase [eg. Aprimay -> APRIMAY]</DawnNewDay.Format.RichText.Upper>
+	<DawnNewDay.Format.RichText.Lower>Converts all text to lowercase [eg. Spring -> spring]</DawnNewDay.Format.RichText.Lower>
+
+	<DawnNewDay.Format.RichText.IfNotEmpty>If the content IS NOT empty, it will show the text - Formats</DawnNewDay.Format.RichText.IfNotEmpty>
+	<DawnNewDay.Format.RichText.IfEmpty>If the content IS empty, it will show the text - Formats</DawnNewDay.Format.RichText.IfEmpty>
+
+	<DawnNewDay.Format.RichText.If>If the content doesn't contain False or it's not empty, it will show the text - Formats</DawnNewDay.Format.RichText.If>
+
+</LanguageData>

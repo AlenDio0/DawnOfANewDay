@@ -170,22 +170,22 @@ namespace DawnNewDay
 
                 listing.Begin(viewRect);
 
-                if (listing.SectionButton(DawnTranslation.Section_Appearance, ref m_AppearanceSection, false))
+                if (listing.SectionButton(DawnTranslation.Appearance.Title, ref m_AppearanceSection, false))
                     listing.Indented(() => ShowAppearanceSection(listing));
 
-                if (listing.SectionButton(DawnTranslation.Section_Duration, ref m_DurationSection))
+                if (listing.SectionButton(DawnTranslation.Duration.Title, ref m_DurationSection))
                     listing.Indented(() => ShowDurationSection(listing));
 
-                if (listing.SectionButton(DawnTranslation.Section_OverlayWidget, ref m_TextSection))
+                if (listing.SectionButton(DawnTranslation.OverlayWidget.Title, ref m_TextSection))
                     listing.Indented(() => ShowOverlayWidgetSection(listing));
 
-                if (listing.SectionButton(DawnTranslation.Section_Sound, ref m_SoundSection))
+                if (listing.SectionButton(DawnTranslation.Sound.Title, ref m_SoundSection))
                     listing.Indented(() => ShowSoundSection(listing));
 
-                if (listing.SectionButton(DawnTranslation.Section_Extra, ref m_ExtraSection))
+                if (listing.SectionButton(DawnTranslation.Extra.Title, ref m_ExtraSection))
                     listing.Indented(() => ShowExtraSection(listing));
 
-                if (listing.SectionButton(DawnTranslation.Section_Compatibility, ref m_CompatibilitySection))
+                if (listing.SectionButton(DawnTranslation.Compatibility.Title, ref m_CompatibilitySection))
                     listing.Indented(() => ShowCompatibilitySection(listing));
 
                 listing.GapLine();
@@ -206,46 +206,46 @@ namespace DawnNewDay
 
         private void ShowHeader(Listing_Standard listing)
         {
-            listing.CheckboxLabeled(DawnTranslation.Label_Enabled, ref Enabled);
-            listing.CheckboxLabeled(DawnTranslation.Label_ScreenshotMode, ref ScreenshotMode);
+            listing.CheckboxLabeled(DawnTranslation.Header.Enabled, ref Enabled);
+            listing.CheckboxLabeled(DawnTranslation.Header.ScreenshotMode, ref ScreenshotMode, DawnTranslation.Header.ScreenshotMode.Tooltip);
 
             listing.Gap();
 
-            if (listing.ButtonText(DawnTranslation.Label_ShowExample))
+            if (listing.ButtonText(DawnTranslation.Header.ShowExample))
             {
-                Messages.Message(DawnTranslation.Message_ShowExample, MessageTypeDefOf.PositiveEvent, false);
+                Messages.Message(DawnTranslation.Header.ShowExampleMessage, MessageTypeDefOf.PositiveEvent, false);
                 m_ShowExample = true;
             }
         }
 
         private void ShowAppearanceSection(Listing_Standard listing)
         {
-            listing.CheckboxLabeled(DawnTranslation.Label_ShowHighlight, ref ShowHighlight);
+            listing.CheckboxLabeled(DawnTranslation.Appearance.ShowHighlight, ref ShowHighlight);
 
             listing.Gap();
 
-            if (listing.ButtonText($"{DawnTranslation.Label_Scale}: {Scale}x"))
+            if (listing.ButtonText($"{DawnTranslation.Appearance.Scale}: {Scale}x"))
             {
                 var scaleModes = SettingsHelper.CreateFloatMenu(DawnData.ScalePresets, scale => new($"{scale}x", () => Scale = scale));
                 Find.WindowStack.Add(scaleModes);
             }
 
-            if (listing.ButtonText(DawnTranslation.Label_OffsetPresets))
+            if (listing.ButtonText(DawnTranslation.Appearance.OffsetPresets.Title))
             {
-                var offsetPresets = SettingsHelper.CreateFloatMenu(DawnTranslation.OffsetPresets, item => new(item.Name, () =>
+                var offsetPresets = SettingsHelper.CreateFloatMenu(DawnTranslation.Appearance.OffsetPresets.Options, item => new(item.Name, () =>
                     Offset = new Vector2(UI.screenWidth, UI.screenHeight) * item.Preset));
                 Find.WindowStack.Add(offsetPresets);
             }
 
-            Offset.x = Mathf.Ceil(listing.SliderLabeled($"{DawnTranslation.Label_Offset} X ({Offset.x} px)", Offset.x, 0f, UI.screenWidth, 0.25f));
-            Offset.y = Mathf.Ceil(listing.SliderLabeled($"{DawnTranslation.Label_Offset} Y ({Offset.y} px)", Offset.y, 0f, UI.screenHeight, 0.25f));
+            Offset.x = Mathf.Ceil(listing.SliderLabeled($"{DawnTranslation.Appearance.Offset} X ({Offset.x} px)", Offset.x, 0f, UI.screenWidth, 0.25f));
+            Offset.y = Mathf.Ceil(listing.SliderLabeled($"{DawnTranslation.Appearance.Offset} Y ({Offset.y} px)", Offset.y, 0f, UI.screenHeight, 0.25f));
         }
 
         private void ShowDurationSection(Listing_Standard listing)
         {
-            listing.LabeledTextFieldNumeric($"{DawnTranslation.Label_DisplayDuration} (seconds)", ref DisplayDurationSeconds, ref m_DisplayDurationBuffer, 0f, 120f);
-            listing.LabeledTextFieldNumeric($"{DawnTranslation.Label_FadeInDuration} (seconds)", ref FadeInDurationSeconds, ref m_FadeInDurationBuffer, 0f, DisplayDurationSeconds);
-            listing.LabeledTextFieldNumeric($"{DawnTranslation.Label_FadeOutDuration} (seconds)", ref FadeOutDurationSeconds, ref m_FadeOutDurationBuffer, 0f, DisplayDurationSeconds);
+            listing.LabeledTextFieldNumeric($"{DawnTranslation.Duration.Display} (seconds)", ref DisplayDurationSeconds, ref m_DisplayDurationBuffer, 0f, 120f);
+            listing.LabeledTextFieldNumeric($"{DawnTranslation.Duration.FadeIn} (seconds)", ref FadeInDurationSeconds, ref m_FadeInDurationBuffer, 0f, DisplayDurationSeconds);
+            listing.LabeledTextFieldNumeric($"{DawnTranslation.Duration.FadeOut} (seconds)", ref FadeOutDurationSeconds, ref m_FadeOutDurationBuffer, 0f, DisplayDurationSeconds);
         }
 
         private void ShowOverlayWidgetSection(Listing_Standard listing)
@@ -274,12 +274,12 @@ namespace DawnNewDay
             if (Widgets.ButtonImage(addRect.ExpandedBy(4f), TexButton.Add))
             {
                 var addMenu = new FloatMenu([
-                    new(DawnTranslation.Label_Text, delegate
+                    new(DawnTranslation.OverlayWidget.Text.Title, delegate
                     {
                         OverlayWidgets.Add(new DawnText());
                         UpdateTextPreviewLabels();
                     }),
-                    new(DawnTranslation.Label_Separator, () => OverlayWidgets.Add(new DawnSeparator()))
+                    new(DawnTranslation.OverlayWidget.Separator.Title, () => OverlayWidgets.Add(new DawnSeparator()))
                     ]);
                 Find.WindowStack.Add(addMenu);
             }
@@ -287,7 +287,7 @@ namespace DawnNewDay
             Rect resetRect = new(rowRect.xMax - iconSize, rowRect.y, iconSize, iconSize);
             if (Widgets.ButtonImage(resetRect.ContractedBy(4f), TexButton.HotReloadDefs))
             {
-                Find.WindowStack.Add(new Dialog_Confirm(DawnTranslation.Message_ResetWarning, delegate
+                Find.WindowStack.Add(new Dialog_Confirm(DawnTranslation.OverlayWidget.ResetWarning, delegate
                     {
                         static IEnumerable<string> SelectTextFormat(List<IDawnWidget> list) =>
                             list.Where(widget => widget is DawnText).Select(widget => ((DawnText)widget).Format)
@@ -304,10 +304,10 @@ namespace DawnNewDay
             }
 
             Rect backupRect = new(resetRect.x - iconSize, rowRect.y, iconSize, iconSize);
-            if (Widgets.ButtonImage(backupRect.ContractedBy(4f), TexButton.Save, true, DawnTranslation.Label_BackupFormats))
+            if (Widgets.ButtonImage(backupRect.ContractedBy(4f), TexButton.Save, true, DawnTranslation.OverlayWidget.Backup.Title))
             {
                 UpdateBackups();
-                Find.WindowStack.Add(new Dialog_Hint(DawnTranslation.Label_BackupFormats, m_BackupFormatTexts));
+                Find.WindowStack.Add(new Dialog_Hint(DawnTranslation.OverlayWidget.Backup.Title, m_BackupFormatTexts));
             }
 
             if (!m_BackupFormatTexts.NullOrEmpty())
@@ -315,7 +315,7 @@ namespace DawnNewDay
                 SettingsHelper.WithColor(Color.yellow, () => Widgets.DrawBox(backupRect));
 
                 SettingsHelper.WithContentColor(Color.gray, () => SettingsHelper.WithFontStyle(FontStyle.Italic,
-                    () => listing.Label(DawnTranslation.Label_BackupWarning(m_BackupFormatTexts.Count))));
+                    () => listing.Label(DawnTranslation.OverlayWidget.Backup.Warning(m_BackupFormatTexts.Count))));
             }
         }
 
@@ -353,7 +353,7 @@ namespace DawnNewDay
 
             Rect previewRect = new(indexRect.xMax, rowRect.y, editRect.x - indexRect.xMax, rowHeight);
 
-            string FormatDeleteMessage(string label, int index) => $"{DawnTranslation.Message_DeleteWarning}: {label}\n\n(N° {index:D2})";
+            string FormatDeleteMessage(string label, int index) => $"{DawnTranslation.OverlayWidget.DeleteWarning}: {label}\n\n(N° {index:D2})";
 
             switch (widget)
             {
@@ -364,7 +364,7 @@ namespace DawnNewDay
                     ShowEditButton(() => Find.WindowStack.Add(new Dialog_EditText(text, index, Scale, m_FormatContext)));
                     ShowDeleteButton(delegate
                     {
-                        string message = $"{FormatDeleteMessage(DawnTranslation.Label_Text, index)} ~ {label.StripTags()}";
+                        string message = $"{FormatDeleteMessage(DawnTranslation.OverlayWidget.Text.Title, index)} ~ {label.StripTags()}";
                         Find.WindowStack.Add(new Dialog_Confirm(message, delegate
                             {
                                 if (!text.Format.NullOrEmpty() && !DawnDefault.OverlayWidgets.Contains(text))
@@ -383,7 +383,7 @@ namespace DawnNewDay
                     ShowEditButton(() => Find.WindowStack.Add(new Dialog_EditSeparator(separator)));
                     ShowDeleteButton(delegate
                     {
-                        string message = FormatDeleteMessage(DawnTranslation.Label_Separator, index);
+                        string message = FormatDeleteMessage(DawnTranslation.OverlayWidget.Separator.Title, index);
                         Find.WindowStack.Add(new Dialog_Confirm(message, () => OverlayWidgets.Remove(separator)));
                     });
                     break;
@@ -395,15 +395,15 @@ namespace DawnNewDay
 
         private void ShowSoundSection(Listing_Standard listing)
         {
-            listing.CheckboxLabeled(DawnTranslation.Label_Enabled, ref SoundEnabled);
+            listing.CheckboxLabeled(DawnTranslation.Sound.Enabled, ref SoundEnabled);
 
             listing.Gap();
 
-            if (listing.ButtonText($"{DawnTranslation.Label_Sound} ({m_SoundDefName})"))
+            if (listing.ButtonText($"{DawnTranslation.Sound.Choose} ({m_SoundDefName})"))
                 Find.WindowStack.Add(new Dialog_ChooseSound(soundDefName => m_SoundDefName = soundDefName, m_SoundDefName));
 
-            SoundVolume = SettingsHelper.SnapToStep(listing.SliderLabeled($"{DawnTranslation.Label_SoundVolume} ({SoundVolume.ToStringPercent()})", SoundVolume, 0.01f, 2f), 0.01f);
-            SoundPitch = SettingsHelper.SnapToStep(listing.SliderLabeled($"{DawnTranslation.Label_SoundPitch} ({SoundPitch.ToStringPercent()})", SoundPitch, 0.01f, 2f), 0.01f);
+            SoundVolume = SettingsHelper.SnapToStep(listing.SliderLabeled($"{DawnTranslation.Sound.Volume} ({SoundVolume.ToStringPercent()})", SoundVolume, 0.01f, 2f), 0.01f);
+            SoundPitch = SettingsHelper.SnapToStep(listing.SliderLabeled($"{DawnTranslation.Sound.Pitch} ({SoundPitch.ToStringPercent()})", SoundPitch, 0.01f, 2f), 0.01f);
         }
 
         private void ShowExtraSection(Listing_Standard listing)
@@ -411,25 +411,25 @@ namespace DawnNewDay
             bool beforeBuffer;
 
             beforeBuffer = StartsAtZero;
-            listing.CheckboxLabeled(DawnTranslation.Label_StartsAtZero, ref StartsAtZero);
+            listing.CheckboxLabeled(DawnTranslation.Extra.StartsAtZero, ref StartsAtZero, DawnTranslation.Extra.StartsAtZero.Tooltip);
             if (beforeBuffer != StartsAtZero)
                 UpdateTextPreviewLabels();
 
             listing.Gap();
 
-            listing.LabeledTextFieldNumeric(DawnTranslation.Label_ShowEveryXDays, ref ShowEveryXDays, ref m_ShowEveryXDaysBuffer, 1f, 1200f);
-            TriggerHour = Mathf.CeilToInt(listing.SliderLabeled($"{DawnTranslation.Label_TriggerHour} ({TriggerHour:00}h)", TriggerHour, 0f, 23f, 0.35f));
+            listing.Tooltip(() => listing.LabeledTextFieldNumeric(DawnTranslation.Extra.ShowEveryXDays, ref ShowEveryXDays, ref m_ShowEveryXDaysBuffer, 1f, 1200f), DawnTranslation.Extra.ShowEveryXDays.Tooltip);
+            listing.Tooltip(() => TriggerHour = Mathf.CeilToInt(listing.SliderLabeled($"{DawnTranslation.Extra.TriggerHour} ({TriggerHour:00}h)", TriggerHour, 0f, 23f, 0.35f)), DawnTranslation.Extra.TriggerHour.Tooltip);
 
             listing.Gap();
 
-            listing.CheckboxLabeled(DawnTranslation.Label_SilentFormatError, ref SilentFormatError);
+            listing.CheckboxLabeled(DawnTranslation.Extra.SilentFormatError, ref SilentFormatError, DawnTranslation.Extra.SilentFormatError.Tooltip);
             if (beforeBuffer != SilentFormatError)
                 UpdateTextPreviewLabels();
         }
 
         private void ShowCompatibilitySection(Listing_Standard listing)
         {
-            if (listing.SectionButton(DawnTranslation.MN_ModName, ref m_MN_CompatibilitySection, false))
+            if (listing.SectionButton(DawnTranslation.Compatibility.ModernNotifications.ModName, ref m_MN_CompatibilitySection, false))
                 listing.Indented(() => ShowMNCompatibilitySection(listing));
         }
 
@@ -437,7 +437,7 @@ namespace DawnNewDay
         {
             if (!ModernNotifications.Present)
             {
-                SettingsHelper.WithContentColor(Color.grey, () => listing.Label(DawnTranslation.Label_ModIncompatibility));
+                SettingsHelper.WithContentColor(Color.grey, () => listing.Label(DawnTranslation.Compatibility.ModIncompatibility));
                 return;
             }
 
@@ -447,15 +447,15 @@ namespace DawnNewDay
             {
                 OverlayWidgets.Add(new DawnText(format, 20, false, false));
                 UpdateTextPreviewLabels();
-                Messages.Message(DawnTranslation.Message_AddedText, MessageTypeDefOf.PositiveEvent, false);
+                Messages.Message(DawnTranslation.OverlayWidget.TextAdded, MessageTypeDefOf.PositiveEvent, false);
             }
 
             Rect reminderRect = addRect.LeftPart(0.475f);
-            if (Widgets.ButtonText(reminderRect, DawnTranslation.Label_MN_AddReminderText))
+            if (Widgets.ButtonText(reminderRect, DawnTranslation.Compatibility.ModernNotifications.AddReminderText))
                 AddTextWidget(DawnDefault.MN_ReminderTextFormat);
 
             Rect occasionRect = addRect.RightPart(0.475f);
-            if (Widgets.ButtonText(occasionRect, DawnTranslation.Label_MN_AddOccasionText))
+            if (Widgets.ButtonText(occasionRect, DawnTranslation.Compatibility.ModernNotifications.AddOccasionText))
                 AddTextWidget(DawnDefault.MN_OccasionTextFormat);
 
             listing.Gap();
@@ -465,15 +465,17 @@ namespace DawnNewDay
 
             Rect formatHintsRect = new(hintsRect.position, new(iconSize, iconSize));
             if (Widgets.ButtonImage(formatHintsRect.ContractedBy(2f), DawnData.CurlyBracketsMN))
-                Find.WindowStack.Add(new Dialog_Hint(DawnTranslation.Label_LabelFormatHints, DawnTranslation.Hints_MN_LabelFormat));
+                Find.WindowStack.Add(new Dialog_Hint(DawnTranslation.Format.Tokens.Title,
+                    DawnTranslation.Compatibility.ModernNotifications.Tokens.Entries));
 
             Rect presetsRect = new(formatHintsRect.xMax + iconSize / 2f, hintsRect.y, iconSize, iconSize);
             if (Widgets.ButtonImage(presetsRect.ContractedBy(2f), DawnData.SquareBracketsMN))
-                Find.WindowStack.Add(new Dialog_Hint(DawnTranslation.Label_MN_LabelFormatPresets, DawnTranslation.Hints_MN_LabelFormatPresets));
+                Find.WindowStack.Add(new Dialog_Hint(DawnTranslation.Compatibility.ModernNotifications.Presets.Title,
+                    DawnTranslation.Compatibility.ModernNotifications.Presets.Entries));
 
             listing.Gap();
 
-            if (listing.SectionButton(DawnTranslation.Label_MN_ExcludeOccasions, ref m_MN_ExcludeOccasionSection, false))
+            if (listing.SectionButton(DawnTranslation.Compatibility.ModernNotifications.ExcludeOccasions, ref m_MN_ExcludeOccasionSection, false))
                 listing.Indented(() => listing.LabeledCheckboxTable(ModernNotificationUtility.OccasionCategories, ref MN_ExcludeOccasionCategory));
         }
 
@@ -484,7 +486,7 @@ namespace DawnNewDay
                 SettingsHelper.WithContentColor(Color.grey,
                     () => SettingsHelper.WithAnchor(TextAnchor.MiddleCenter,
                     () => SettingsHelper.WithFontStyle(FontStyle.Italic,
-                    () => Widgets.Label(previewRect, $"[{DawnTranslation.Label_BlankPreviewWarning}]"))));
+                    () => Widgets.Label(previewRect, $"[{DawnTranslation.OverlayWidget.BlankPreviewWarning}]"))));
             }
             else
             {
@@ -527,17 +529,17 @@ namespace DawnNewDay
             m_BackupFormatTexts.Clear();
             void TryAddBackup(string format, string label, bool legacy)
             {
-                string legacyStr = legacy ? $"({DawnTranslation.Label_Legacy}) " : string.Empty;
+                string legacyStr = legacy ? $"({DawnTranslation.Misc.Legacy}) " : string.Empty;
                 if (!format.NullOrEmpty())
                     m_BackupFormatTexts.TryAdd(format, $"{legacyStr} {label}");
             }
 
-            TryAddBackup(Legacy_UpperTextFormat, DawnTranslation.Label_UpperTextFormat, true);
-            TryAddBackup(Legacy_BottomTextFormat, DawnTranslation.Label_BottomTextFormat, true);
-            TryAddBackup(Legacy_SubtitleTextFormat, DawnTranslation.Label_SubtitleTextFormat, true);
+            TryAddBackup(Legacy_UpperTextFormat, DawnTranslation.Format.UpperTextFormat, true);
+            TryAddBackup(Legacy_BottomTextFormat, DawnTranslation.Format.BottomTextFormat, true);
+            TryAddBackup(Legacy_SubtitleTextFormat, DawnTranslation.Format.SubtitleTextFormat, true);
 
             for (int i = 0; i < m_RemovedFormatTexts.Count; i++)
-                TryAddBackup(m_RemovedFormatTexts[i], DawnTranslation.Description_BackupFormat(i), false);
+                TryAddBackup(m_RemovedFormatTexts[i], DawnTranslation.OverlayWidget.Backup.Description(i), false);
 
         }
 

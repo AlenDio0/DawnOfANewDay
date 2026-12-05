@@ -141,15 +141,25 @@ namespace DawnNewDay.Utils
             listing.ColumnWidth += gap;
         }
 
-        public static Listing_Standard Indented(this Listing_Standard listing, Action action, float gap = 32f)
+        public static void Indented(this Listing_Standard listing, Action action, float gap = 32f)
         {
             BeginIndentation(listing, gap);
 
             action?.Invoke();
 
             EndIndentation(listing, gap);
+        }
 
-            return listing;
+        public static void Tooltip(this Listing_Standard listing, Action action, string tooltip)
+        {
+            Rect tooltipRect = listing.GetRect(0f);
+
+            action?.Invoke();
+
+            tooltipRect.height = listing.CurHeight - tooltipRect.y;
+
+            Widgets.DrawHighlightIfMouseover(tooltipRect);
+            TooltipHandler.TipRegion(tooltipRect, tooltip);
         }
 
         public static void With<T>(Func<T> getter, Action<T> setter, T value, Action action)

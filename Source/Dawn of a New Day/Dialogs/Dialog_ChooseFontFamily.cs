@@ -31,9 +31,9 @@ namespace DawnNewDay.Dialogs
 
         public override List<string> InitialValues => [.. OSFontNames];
 
-        public override string HeaderLabel => DawnTranslation.Label_FontFamily;
+        public override string HeaderLabel => DawnTranslation.OverlayWidget.Text.FontFamily;
 
-        public override string DefaultValue => DawnTranslation.Label_DefaultFont;
+        public override string DefaultValue => DawnTranslation.OverlayWidget.Text.DefaultFont;
 
         public override IEnumerable<string> WhereShowable(IEnumerable<string> list) =>
             list.Where(fontName => !fontName.ToUpper().Contains("BOLD"))

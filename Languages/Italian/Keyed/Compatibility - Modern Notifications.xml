@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+	<!-- Compatibility - Modern Notifications Section-->
+
+	<DawnNewDay.Compatibility.ModernNotifications.AddReminderText>Aggiungi Promemoria all'Overlay</DawnNewDay.Compatibility.ModernNotifications.AddReminderText>
+	<DawnNewDay.Compatibility.ModernNotifications.AddOccasionText>Aggiungi Occasione all'Overlay</DawnNewDay.Compatibility.ModernNotifications.AddOccasionText>
+
+	<DawnNewDay.Compatibility.ModernNotifications.ExcludeOccasions>Escludi dalle Occasioni</DawnNewDay.Compatibility.ModernNotifications.ExcludeOccasions>
+	
+	<!-- INCOMPLETE -->
+	<!-- INCOMPLETE -->
+	<!-- INCOMPLETE -->
+	
+</LanguageData>

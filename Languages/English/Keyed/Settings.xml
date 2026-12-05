@@ -2,90 +2,100 @@
 <LanguageData>
 
 	<!-- Misc -->
-	<DawnNewDay.Label_Legacy>Legacy</DawnNewDay.Label_Legacy>
+	<DawnNewDay.Misc.Legacy>Legacy</DawnNewDay.Misc.Legacy>
 
 	<!-- Header -->
-	<DawnNewDay.Label_Enabled>Enabled</DawnNewDay.Label_Enabled>
-	<DawnNewDay.Label_ScreenshotMode>Screenshot Mode</DawnNewDay.Label_ScreenshotMode>
-
-	<DawnNewDay.Label_ShowExample>Show Example</DawnNewDay.Label_ShowExample>
-	<DawnNewDay.Message_ShowExample>'{0}' Example will be triggered in the next possible tick.</DawnNewDay.Message_ShowExample>
+	<DawnNewDay.Header.Enabled>Enabled</DawnNewDay.Header.Enabled>
+	
+	<DawnNewDay.Header.ScreenshotMode>Screenshot Mode</DawnNewDay.Header.ScreenshotMode>
+	<DawnNewDay.Header.ScreenshotMode.Tooltip>If enabled, it will hide the overlay during Screenshot Mode (F11)</DawnNewDay.Header.ScreenshotMode.Tooltip>
+	
+	<DawnNewDay.Header.ShowExample>Show Example</DawnNewDay.Header.ShowExample>
+	<DawnNewDay.Header.ShowExampleMessage>'{0}' Example will be triggered in the next possible tick.</DawnNewDay.Header.ShowExampleMessage>
 
 	<!-- Appearance Section -->
-	<DawnNewDay.Section_Appearance>Appearance</DawnNewDay.Section_Appearance>
+	<DawnNewDay.Appearance.Title>Appearance</DawnNewDay.Appearance.Title>
 
-	<DawnNewDay.Label_ShowHighlight>Show Highlight</DawnNewDay.Label_ShowHighlight>
-	<DawnNewDay.Label_Scale>Scale</DawnNewDay.Label_Scale>
-	<DawnNewDay.Label_Offset>Offset</DawnNewDay.Label_Offset>
-	<DawnNewDay.Label_OffsetPresets>Offset Presets</DawnNewDay.Label_OffsetPresets>
+	<DawnNewDay.Appearance.ShowHighlight>Show Highlight</DawnNewDay.Appearance.ShowHighlight>
+	<DawnNewDay.Appearance.Scale>Scale</DawnNewDay.Appearance.Scale>
+	<DawnNewDay.Appearance.Offset>Offset</DawnNewDay.Appearance.Offset>
 
-	<DawnNewDay.Offset_MiddleTop>(Middle, Top) ↑</DawnNewDay.Offset_MiddleTop>
-	<DawnNewDay.Offset_MiddleBottom>(Middle, Bottom) ↓</DawnNewDay.Offset_MiddleBottom>
-	<DawnNewDay.Offset_MiddleMiddle>(Middle, Middle) ▪</DawnNewDay.Offset_MiddleMiddle>
-	<DawnNewDay.Offset_LeftMiddle>(Left, Middle) ←</DawnNewDay.Offset_LeftMiddle>
-	<DawnNewDay.Offset_RightMiddle>(Right, Middle) →</DawnNewDay.Offset_RightMiddle>
-	<DawnNewDay.Offset_LeftTop>(Left, Top) ↖</DawnNewDay.Offset_LeftTop>
-	<DawnNewDay.Offset_RightTop>(Right, Top) ↗</DawnNewDay.Offset_RightTop>
-	<DawnNewDay.Offset_LeftBottom>(Left, Bottom) ↙</DawnNewDay.Offset_LeftBottom>
-	<DawnNewDay.Offset_RightBottom>(Right, Bottom) ↘</DawnNewDay.Offset_RightBottom>
+	<DawnNewDay.Appearance.OffsetPresets.Title>Offset Presets</DawnNewDay.Appearance.OffsetPresets.Title>
+
+	<DawnNewDay.Appearance.OffsetPresets.MiddleTop>(Middle, Top) ↑</DawnNewDay.Appearance.OffsetPresets.MiddleTop>
+	<DawnNewDay.Appearance.OffsetPresets.MiddleBottom>(Middle, Bottom) ↓</DawnNewDay.Appearance.OffsetPresets.MiddleBottom>
+	<DawnNewDay.Appearance.OffsetPresets.MiddleMiddle>(Middle, Middle) ▪</DawnNewDay.Appearance.OffsetPresets.MiddleMiddle>
+	<DawnNewDay.Appearance.OffsetPresets.LeftMiddle>(Left, Middle) ←</DawnNewDay.Appearance.OffsetPresets.LeftMiddle>
+	<DawnNewDay.Appearance.OffsetPresets.RightMiddle>(Right, Middle) →</DawnNewDay.Appearance.OffsetPresets.RightMiddle>
+	<DawnNewDay.Appearance.OffsetPresets.LeftTop>(Left, Top) ↖</DawnNewDay.Appearance.OffsetPresets.LeftTop>
+	<DawnNewDay.Appearance.OffsetPresets.RightTop>(Right, Top) ↗</DawnNewDay.Appearance.OffsetPresets.RightTop>
+	<DawnNewDay.Appearance.OffsetPresets.LeftBottom>(Left, Bottom) ↙</DawnNewDay.Appearance.OffsetPresets.LeftBottom>
+	<DawnNewDay.Appearance.OffsetPresets.RightBottom>(Right, Bottom) ↘</DawnNewDay.Appearance.OffsetPresets.RightBottom>
 	
 	<!-- Duration Section -->
-	<DawnNewDay.Section_Duration>Duration</DawnNewDay.Section_Duration>
+	<DawnNewDay.Duration.Title>Duration</DawnNewDay.Duration.Title>
 
-	<DawnNewDay.Label_DisplayDuration>Total Display Duration</DawnNewDay.Label_DisplayDuration>
-	<DawnNewDay.Label_FadeInDuration>Fade In Duration</DawnNewDay.Label_FadeInDuration>
-	<DawnNewDay.Label_FadeOutDuration>Fade Out Duration</DawnNewDay.Label_FadeOutDuration>
+	<DawnNewDay.Duration.Display>Total Display Duration</DawnNewDay.Duration.Display>
+	<DawnNewDay.Duration.FadeIn>Fade In Duration</DawnNewDay.Duration.FadeIn>
+	<DawnNewDay.Duration.FadeOut>Fade Out Duration</DawnNewDay.Duration.FadeOut>
 
 	<!-- Overlay Widget Section -->
-	<DawnNewDay.Section_OverlayWidget>Overlay Widget</DawnNewDay.Section_OverlayWidget>
+	<DawnNewDay.OverlayWidget.Title>Overlay Widget</DawnNewDay.OverlayWidget.Title>
 
-	<DawnNewDay.Label_Text>Text</DawnNewDay.Label_Text>
-	<DawnNewDay.Label_Separator>Separator</DawnNewDay.Label_Separator>
+	<DawnNewDay.OverlayWidget.TextAdded>Successfully added the text into Overlay Widgets.</DawnNewDay.OverlayWidget.TextAdded>
+	<DawnNewDay.OverlayWidget.BlankPreviewWarning>Preview is blank because of conditional tags</DawnNewDay.OverlayWidget.BlankPreviewWarning>
 
-	<DawnNewDay.Label_BlankPreviewWarning>Preview is blank because of conditional tags</DawnNewDay.Label_BlankPreviewWarning>
-	
-	<DawnNewDay.Message_AddedText>Successfully added the text into Overlay Widgets.</DawnNewDay.Message_AddedText>
+	<DawnNewDay.OverlayWidget.ResetWarning>Confirm to reset every widget to default.</DawnNewDay.OverlayWidget.ResetWarning>
+	<DawnNewDay.OverlayWidget.DeleteWarning>Confirm to delete</DawnNewDay.OverlayWidget.DeleteWarning>
 
-	<DawnNewDay.Message_ResetWarning>Confirm to reset every widget to default.</DawnNewDay.Message_ResetWarning>
-	<DawnNewDay.Message_DeleteWarning>Confirm to delete</DawnNewDay.Message_DeleteWarning>
-	
-	<DawnNewDay.Label_BackupFormats>Backup Formats</DawnNewDay.Label_BackupFormats>
-	<DawnNewDay.Description_BackupFormat>Removed Text Format {0} (Will be deleted after restart...)</DawnNewDay.Description_BackupFormat>
+	<DawnNewDay.OverlayWidget.Text.Title>Text</DawnNewDay.OverlayWidget.Text.Title>
 
-	<DawnNewDay.Label_BackupWarning>Attention: There are format text backup(s) present that could be restored. ({0} found)</DawnNewDay.Label_BackupWarning>
-	
-	<DawnNewDay.Label_DefaultFont>Default Game Font</DawnNewDay.Label_DefaultFont>
-	<DawnNewDay.Label_FontFamily>Choose Font Family</DawnNewDay.Label_FontFamily>
-	<DawnNewDay.Label_FontSize>Font Size</DawnNewDay.Label_FontSize>
-	<DawnNewDay.Label_Bold>Bold</DawnNewDay.Label_Bold>
-	<DawnNewDay.Label_Italic>Italic</DawnNewDay.Label_Italic>
-	<DawnNewDay.Label_TextColor>Text Color</DawnNewDay.Label_TextColor>
-	<DawnNewDay.Label_OutlineThickness>Outline Thickness</DawnNewDay.Label_OutlineThickness>
-	<DawnNewDay.Label_OutlineColor>Outline Color</DawnNewDay.Label_OutlineColor>
+	<DawnNewDay.OverlayWidget.Text.DefaultFont>Default Game Font</DawnNewDay.OverlayWidget.Text.DefaultFont>
+	<DawnNewDay.OverlayWidget.Text.FontFamily>Choose Font Family</DawnNewDay.OverlayWidget.Text.FontFamily>
+	<DawnNewDay.OverlayWidget.Text.FontSize>Font Size</DawnNewDay.OverlayWidget.Text.FontSize>
+	<DawnNewDay.OverlayWidget.Text.Bold>Bold</DawnNewDay.OverlayWidget.Text.Bold>
+	<DawnNewDay.OverlayWidget.Text.Italic>Italic</DawnNewDay.OverlayWidget.Text.Italic>
+	<DawnNewDay.OverlayWidget.Text.Color>Text Color</DawnNewDay.OverlayWidget.Text.Color>
+	<DawnNewDay.OverlayWidget.Text.OutlineThickness>Outline Thickness</DawnNewDay.OverlayWidget.Text.OutlineThickness>
+	<DawnNewDay.OverlayWidget.Text.OutlineColor>Outline Color</DawnNewDay.OverlayWidget.Text.OutlineColor>
 
-	<DawnNewDay.Label_WidthPercentage>Width</DawnNewDay.Label_WidthPercentage>
-	<DawnNewDay.Label_Thickness>Thickness</DawnNewDay.Label_Thickness>
-	<DawnNewDay.Label_Padding>Padding</DawnNewDay.Label_Padding>
-	<DawnNewDay.Label_Color>Color</DawnNewDay.Label_Color>
+	<DawnNewDay.OverlayWidget.Separator.Title>Separator</DawnNewDay.OverlayWidget.Separator.Title>
+
+	<DawnNewDay.OverlayWidget.Separator.WidthPercentage>Width</DawnNewDay.OverlayWidget.Separator.WidthPercentage>
+	<DawnNewDay.OverlayWidget.Separator.Thickness>Thickness</DawnNewDay.OverlayWidget.Separator.Thickness>
+	<DawnNewDay.OverlayWidget.Separator.Padding>Padding</DawnNewDay.OverlayWidget.Separator.Padding>
+	<DawnNewDay.OverlayWidget.Separator.Color>Color</DawnNewDay.OverlayWidget.Separator.Color>
+
+	<DawnNewDay.OverlayWidget.Backup.Title>Backup Formats</DawnNewDay.OverlayWidget.Backup.Title>
+	<DawnNewDay.OverlayWidget.Backup.Description>Removed Text Format {0} (Will be deleted after restart...)</DawnNewDay.OverlayWidget.Backup.Description>
+	<DawnNewDay.OverlayWidget.Backup.Warning>Attention: There are format text backup(s) present that could be restored. ({0} found)</DawnNewDay.OverlayWidget.Backup.Warning>
 
 	<!-- Sound Section -->
-	<DawnNewDay.Section_Sound>Sound</DawnNewDay.Section_Sound>
+	<DawnNewDay.Sound.Title>Sound</DawnNewDay.Sound.Title>
 
-	<DawnNewDay.Label_Sound>Choose Sound</DawnNewDay.Label_Sound>
-	<DawnNewDay.Label_SoundVolume>Sound Volume</DawnNewDay.Label_SoundVolume>
-	<DawnNewDay.Label_SoundPitch>Sound Pitch</DawnNewDay.Label_SoundPitch>
+	<DawnNewDay.Sound.Enabled>Enabled</DawnNewDay.Sound.Enabled>
+	<DawnNewDay.Sound.Choose>Choose Sound</DawnNewDay.Sound.Choose>
+	<DawnNewDay.Sound.Volume>Sound Volume</DawnNewDay.Sound.Volume>
+	<DawnNewDay.Sound.Pitch>Sound Pitch</DawnNewDay.Sound.Pitch>
 
 	<!-- Extra Section -->
-	<DawnNewDay.Section_Extra>Extra</DawnNewDay.Section_Extra>
+	<DawnNewDay.Extra.Title>Extra</DawnNewDay.Extra.Title>
 
-	<DawnNewDay.Label_StartsAtZero>Starts at Zero</DawnNewDay.Label_StartsAtZero>
-	<DawnNewDay.Label_ShowEveryXDays>Show Every X Days</DawnNewDay.Label_ShowEveryXDays>
-	<DawnNewDay.Label_TriggerHour>Trigger Hour</DawnNewDay.Label_TriggerHour>
-	<DawnNewDay.Label_SilentFormatError>Silent Format Error</DawnNewDay.Label_SilentFormatError>
+	<DawnNewDay.Extra.StartsAtZero>Starts at Zero</DawnNewDay.Extra.StartsAtZero>
+	<DawnNewDay.Extra.StartsAtZero.Tooltip>If enabled, the day token will start the count from 0 instead of 1</DawnNewDay.Extra.StartsAtZero.Tooltip>
+	
+	<DawnNewDay.Extra.ShowEveryXDays>Show Every X Days</DawnNewDay.Extra.ShowEveryXDays>
+	<DawnNewDay.Extra.ShowEveryXDays.Tooltip>Instead of showing the overlay every day, it can configured to be triggered every X days</DawnNewDay.Extra.ShowEveryXDays.Tooltip>
+	
+	<DawnNewDay.Extra.TriggerHour>Trigger Hour</DawnNewDay.Extra.TriggerHour>
+	<DawnNewDay.Extra.TriggerHour.Tooltip>Choose at which hour the overlay will be triggered (Default: 6h)</DawnNewDay.Extra.TriggerHour.Tooltip>
+	
+	<DawnNewDay.Extra.SilentFormatError>Silent Format Error</DawnNewDay.Extra.SilentFormatError>
+	<DawnNewDay.Extra.SilentFormatError.Tooltip>If enabled, in case a token returns an error, it will clear the token instead of showing the token raw</DawnNewDay.Extra.SilentFormatError.Tooltip>
 
 	<!-- Compatibility Section -->
-	<DawnNewDay.Section_Compatibility>Compatibility</DawnNewDay.Section_Compatibility>
+	<DawnNewDay.Compatibility.Title>Compatibility</DawnNewDay.Compatibility.Title>
 
-	<DawnNewDay.Label_ModIncompatibility>This mod isn't currently active or it's incompatible with this RimWorld version or Mod version...</DawnNewDay.Label_ModIncompatibility>
+	<DawnNewDay.Compatibility.ModIncompatibility>This mod isn't currently active or it's incompatible with this RimWorld version or Mod version...</DawnNewDay.Compatibility.ModIncompatibility>
 
 </LanguageData>

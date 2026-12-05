@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+	<!-- Format Section -->
+	<DawnNewDay.Format.TextFormat>Формат текста</DawnNewDay.Format.TextFormat>
+	
+	<DawnNewDay.Format.UpperTextFormat>Формат верхнего текста</DawnNewDay.Format.UpperTextFormat>
+	<DawnNewDay.Format.BottomTextFormat>Формат нижнего текста</DawnNewDay.Format.BottomTextFormat>
+	<DawnNewDay.Format.SubtitleTextFormat>Формат текста подзаголовка</DawnNewDay.Format.SubtitleTextFormat>
+
+
+	<DawnNewDay.Format.Presets.Title>Пресеты форматов</DawnNewDay.Format.Presets.Title>
+
+	<DawnNewDay.Format.Presets.DayAndHour>День и час [напр. ДЕНЬ 5 06:00]</DawnNewDay.Format.Presets.DayAndHour>
+	
+	<!-- INCOMPLETE -->
+	<!-- INCOMPLETE -->
+	<!-- INCOMPLETE -->
+
+	<DawnNewDay.Format.Presets.Date>Дата [напр. 2-й день Билоя, 5500]</DawnNewDay.Format.Presets.Date>
+	<DawnNewDay.Format.Presets.TemperatureWithColor>Температура с цветом [напр. -10C -&gt; Ледяной, 50C -&gt; Оранжевый]</DawnNewDay.Format.Presets.TemperatureWithColor>
+	<DawnNewDay.Format.Presets.SomewherePlace>Местность [напр. Тилпайя Y5521, где-то в пустыне]</DawnNewDay.Format.Presets.SomewherePlace>
+	<DawnNewDay.Format.Presets.UpperFormatDefault>Формат верхнего текста по умолчанию</DawnNewDay.Format.Presets.UpperFormatDefault>
+	<DawnNewDay.Format.Presets.BottomFormatDefault>Формат нижнего текста по умолчанию</DawnNewDay.Format.Presets.BottomFormatDefault>
+	<DawnNewDay.Format.Presets.SubtitleFormatDefault>Формат текста подзаголовка по умолчанию</DawnNewDay.Format.Presets.SubtitleFormatDefault>
+
+	<DawnNewDay.Format.Tokens.Title>Подсказки по форматам</DawnNewDay.Format.Tokens.Title>
+
+	<DawnNewDay.Format.Tokens.DAY_SETTLE>День с момента основания поселения</DawnNewDay.Format.Tokens.DAY_SETTLE>
+	<DawnNewDay.Format.Tokens.DAY_QUADRUM>День относительно квадрума (С ДНЯ 1 по ДЕНЬ 15)</DawnNewDay.Format.Tokens.DAY_QUADRUM>
+	<DawnNewDay.Format.Tokens.DAY_QUADRUM_ORDINAL>День относительно квадрума (С ДНЯ 1 по ДЕНЬ 15) [напр. 3-й, 12-й]</DawnNewDay.Format.Tokens.DAY_QUADRUM_ORDINAL>
+	<DawnNewDay.Format.Tokens.DAY_SEASON>День относительно сезона</DawnNewDay.Format.Tokens.DAY_SEASON>
+	<DawnNewDay.Format.Tokens.DAY_YEAR>День относительно года (С ДНЯ 1 по ДЕНЬ 60)</DawnNewDay.Format.Tokens.DAY_YEAR>
+
+	<DawnNewDay.Format.Tokens.YEAR>Полный год [напр. 5500]</DawnNewDay.Format.Tokens.YEAR>
+	<DawnNewDay.Format.Tokens.YEAR_D2>Двузначный год [напр. 00]</DawnNewDay.Format.Tokens.YEAR_D2>
+
+	<DawnNewDay.Format.Tokens.QUADRUM>Квадрум [напр. Первомартель]</DawnNewDay.Format.Tokens.QUADRUM>
+	<DawnNewDay.Format.Tokens.SEASON>Сезон [напр. Весна]</DawnNewDay.Format.Tokens.SEASON>
+
+	<DawnNewDay.Format.Tokens.HOUR>Час [напр. 6, 12]</DawnNewDay.Format.Tokens.HOUR>
+	<DawnNewDay.Format.Tokens.HOUR_D2>Двузначный час [напр. 06, 12]</DawnNewDay.Format.Tokens.HOUR_D2>
+
+	<!-- INCOMPLETE -->
+	<!-- INCOMPLETE -->
+	<!-- INCOMPLETE -->
+
+	<DawnNewDay.Format.Tokens.WEATHER>Погода [напр. Ясно]</DawnNewDay.Format.Tokens.WEATHER>
+
+	<DawnNewDay.Format.Tokens.TEMPERATURE>Температура [напр. 23.3C, 281.1K, 44.7F]</DawnNewDay.Format.Tokens.TEMPERATURE>
+	<DawnNewDay.Format.Tokens.TEMPERATURE_COLOR>Цвет температуры в Hex [напр. #RRGGBB] - цветной текст</DawnNewDay.Format.Tokens.TEMPERATURE_COLOR>
+
+	<DawnNewDay.Format.Tokens.WORLD>Название планеты [напр. Бортце Карзан]</DawnNewDay.Format.Tokens.WORLD>
+	<DawnNewDay.Format.Tokens.BIOME>Тип биома [напр. Тундра]</DawnNewDay.Format.Tokens.BIOME>
+	<DawnNewDay.Format.Tokens.TERRAIN>Тип рельефа [напр. Небольшие холмы]</DawnNewDay.Format.Tokens.TERRAIN>
+
+	<DawnNewDay.Format.Tokens.ELEVATION>Высота над уровнем моря [напр. 467m]</DawnNewDay.Format.Tokens.ELEVATION>
+	<DawnNewDay.Format.Tokens.ELEVATION_KM>Высота над уровнем моря в км [напр. 1.21km]</DawnNewDay.Format.Tokens.ELEVATION_KM>
+
+	<DawnNewDay.Format.Tokens.POLLUTION>Процент загрязнения [напр. 69.1%]</DawnNewDay.Format.Tokens.POLLUTION>
+
+	<DawnNewDay.Format.Tokens.CONDITION>Погодное/игровое условие [напр. Солнечная вспышка, Токсичные осадки]</DawnNewDay.Format.Tokens.CONDITION>
+
+	<DawnNewDay.Format.Tokens.FACTION>Название фракции [напр. Фордо, Империя]</DawnNewDay.Format.Tokens.FACTION>
+	<DawnNewDay.Format.Tokens.SETTLEMENT>Название поселения [напр. Троя, Рим]</DawnNewDay.Format.Tokens.SETTLEMENT>
+
+	<DawnNewDay.Format.Tokens.ENDLINE>EnЗавершает текущую строку и начинает новую [напр. Строка 1{ENDLINE}Строка 2]</DawnNewDay.Format.Tokens.ENDLINE>
+
+	<!-- INCOMPLETE -->
+	<!-- INCOMPLETE -->
+	<!-- INCOMPLETE -->
+
+	<DawnNewDay.Format.Operators.Addition>Сложение для форматов/значений [напр. {DAY_SETTLE + СМЕЩЕНИЕ_ЗДЕСЬ}]</DawnNewDay.Format.Operators.Addition>
+	<DawnNewDay.Format.Operators.Subtraction>Вычитание для форматов/значений [напр. {YEAR - СМЕЩЕНИЕ_ЗДЕСЬ}]</DawnNewDay.Format.Operators.Subtraction>
+	<DawnNewDay.Format.Operators.Multiplication>Умножение для форматов/значений [напр. {2 * ELEVATION}]</DawnNewDay.Format.Operators.Multiplication>
+	<DawnNewDay.Format.Operators.Division>Деление для форматов/значений [напр. {FONTSIZE / 2}]</DawnNewDay.Format.Operators.Division>
+
+	<!-- INCOMPLETE -->
+	<!-- INCOMPLETE -->
+	<!-- INCOMPLETE -->
+
+	<DawnNewDay.Format.RichText.Title>Подсказки по разметке текста</DawnNewDay.Format.RichText.Title>
+
+	<DawnNewDay.Format.RichText.Color>Изменяет цвет текста {COLOR_HERE: [напр. RED, blue]}</DawnNewDay.Format.RichText.Color>
+	<DawnNewDay.Format.RichText.ColorRGB>Изменяет цвет текста {RRGGBB_HERE: [напр. FF00FF, a0a0a0]}</DawnNewDay.Format.RichText.ColorRGB>
+	<DawnNewDay.Format.RichText.ColorRGBA>Изменяет цвет текста {RRGGBBAA_HERE: [напр. FF00FFA0, a0a0a0ff]}</DawnNewDay.Format.RichText.ColorRGBA>
+
+	<DawnNewDay.Format.RichText.Bold>Делает текст полужирным</DawnNewDay.Format.RichText.Bold>
+	<DawnNewDay.Format.RichText.Italic>Делает текст курсивным</DawnNewDay.Format.RichText.Italic>
+	<DawnNewDay.Format.RichText.FontSize>Изменяет размер шрифта текста</DawnNewDay.Format.RichText.FontSize>
+
+	<DawnNewDay.Format.RichText.TitleCase>Делает заглавной первую букву каждого слова [напр. фОРт заНКУдо -> Форт Занкудо]</DawnNewDay.Format.RichText.TitleCase>
+	<DawnNewDay.Format.RichText.Upper>Переводит весь текст в верхний регистр [напр. Первомартель -> ПЕРВОМАРТЕЛЬ]</DawnNewDay.Format.RichText.Upper>
+	<DawnNewDay.Format.RichText.Lower>Переводит весь текст в нижний регистр [напр. Весна -> весна]</DawnNewDay.Format.RichText.Lower>
+
+	<DawnNewDay.Format.RichText.IfNotEmpty>Если значение НЕ пустое, текст будет отображен — Форматы</DawnNewDay.Format.RichText.IfNotEmpty>
+	<DawnNewDay.Format.RichText.IfEmpty>Если значение пустое, текст будет отображен — Форматы</DawnNewDay.Format.RichText.IfEmpty>
+
+	<!-- INCOMPLETE -->
+	<!-- INCOMPLETE -->
+	<!-- INCOMPLETE -->
+
+</LanguageData>

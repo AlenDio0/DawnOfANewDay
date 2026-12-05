@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+	<!-- Compatibility - Modern Notifications Section-->
+
+	<!-- INCOMPLETE -->
+	<!-- INCOMPLETE -->
+	<!-- INCOMPLETE -->
+
+	<DawnNewDay.Compatibility.ModernNotifications.ExcludeOccasions>排除事件...</DawnNewDay.Compatibility.ModernNotifications.ExcludeOccasions>
+
+	<DawnNewDay.Compatibility.ModernNotifications.Presets.ReminderRemainWithSeverityColor>提醒-基于严重性颜色的Majora's Mask格式</DawnNewDay.Compatibility.ModernNotifications.Presets.ReminderRemainWithSeverityColor>
+	<DawnNewDay.Compatibility.ModernNotifications.Presets.ReminderRemainWithTimeColor>提醒-基于时间颜色的Majora's Mask格式</DawnNewDay.Compatibility.ModernNotifications.Presets.ReminderRemainWithTimeColor>
+	<DawnNewDay.Compatibility.ModernNotifications.Presets.OccasionRemainWithTimeColor>事件-基于时间颜色的Majora's Mask格式</DawnNewDay.Compatibility.ModernNotifications.Presets.OccasionRemainWithTimeColor>
+	<DawnNewDay.Compatibility.ModernNotifications.Presets.ReminderTextFormat>（初始字段）提醒文本格式</DawnNewDay.Compatibility.ModernNotifications.Presets.ReminderTextFormat>
+	<DawnNewDay.Compatibility.ModernNotifications.Presets.OccasionTextFormat>（初始字段）事件文本格式</DawnNewDay.Compatibility.ModernNotifications.Presets.OccasionTextFormat>
+
+	<DawnNewDay.Compatibility.ModernNotifications.Tokens.REMINDER_TITLE>提醒 - 标题 [如: Doomsday]</DawnNewDay.Compatibility.ModernNotifications.Tokens.REMINDER_TITLE>
+	<DawnNewDay.Compatibility.ModernNotifications.Tokens.REMINDER_MESSAGE>提醒 - 信息</DawnNewDay.Compatibility.ModernNotifications.Tokens.REMINDER_MESSAGE>
+	<DawnNewDay.Compatibility.ModernNotifications.Tokens.REMINDER_DAY_YEAR>提醒 - 相对于年份的日期 [如： 14, 48]</DawnNewDay.Compatibility.ModernNotifications.Tokens.REMINDER_DAY_YEAR>
+
+	<DawnNewDay.Compatibility.ModernNotifications.Tokens.REMINDER_SEVERITY_COLOR>提醒 - 严重程度  HEX色号 [如：#RRGGBB] -  富文本颜色标签</DawnNewDay.Compatibility.ModernNotifications.Tokens.REMINDER_SEVERITY_COLOR>
+	<DawnNewDay.Compatibility.ModernNotifications.Tokens.REMINDER_REMAINING>提醒 - 动态时间剩余 [如: 72小时, 4天, 1年]</DawnNewDay.Compatibility.ModernNotifications.Tokens.REMINDER_REMAINING>
+	<DawnNewDay.Compatibility.ModernNotifications.Tokens.REMINDER_REMAINING_DAY>提醒 - 动态时间剩余（固定天数单位） [如: 1, 24, 19]</DawnNewDay.Compatibility.ModernNotifications.Tokens.REMINDER_REMAINING_DAY>
+	<DawnNewDay.Compatibility.ModernNotifications.Tokens.REMINDER_REMAINING_HOUR>提醒 - 动态时间剩余（固定小时单位） [如: 16, 24]</DawnNewDay.Compatibility.ModernNotifications.Tokens.REMINDER_REMAINING_HOUR>
+
+	<DawnNewDay.Compatibility.ModernNotifications.Tokens.OCCASION_CATEGORY>事件 - 类型 [如: 里程碑，殖民者生日]</DawnNewDay.Compatibility.ModernNotifications.Tokens.OCCASION_CATEGORY>
+	<DawnNewDay.Compatibility.ModernNotifications.Tokens.OCCASION_LABEL>事件 - 标签</DawnNewDay.Compatibility.ModernNotifications.Tokens.OCCASION_LABEL>
+	<DawnNewDay.Compatibility.ModernNotifications.Tokens.OCCASION_DETAIL>事件 - 细节</DawnNewDay.Compatibility.ModernNotifications.Tokens.OCCASION_DETAIL>
+	<DawnNewDay.Compatibility.ModernNotifications.Tokens.OCCASION_DAY_YEAR>事件 - 相对于年份的日期 [如: 14, 48]</DawnNewDay.Compatibility.ModernNotifications.Tokens.OCCASION_DAY_YEAR>
+
+	<DawnNewDay.Compatibility.ModernNotifications.Tokens.REMINDER_REMAINING_COLOR>提醒 - 剩余时间 HEX色号 [如：#RRGGBB] -  富文本颜色标签</DawnNewDay.Compatibility.ModernNotifications.Tokens.REMINDER_REMAINING_COLOR>
+
+	<DawnNewDay.Compatibility.ModernNotifications.Tokens.OCCASION_REMAINING>事件 -动态时间剩余 [如: 72小时， 4天, 1年]</DawnNewDay.Compatibility.ModernNotifications.Tokens.OCCASION_REMAINING>
+	<DawnNewDay.Compatibility.ModernNotifications.Tokens.OCCASION_REMAINING_DAY>事件 - 动态时间剩余（固定天数单位） [如: 1, 24, 19]</DawnNewDay.Compatibility.ModernNotifications.Tokens.OCCASION_REMAINING_DAY>
+	<DawnNewDay.Compatibility.ModernNotifications.Tokens.OCCASION_REMAINING_HOUR>事件 - 动态时间剩余（固定小时单位） [如: 16, 24]</DawnNewDay.Compatibility.ModernNotifications.Tokens.OCCASION_REMAINING_HOUR>
+
+	<DawnNewDay.Compatibility.ModernNotifications.Tokens.OCCASION_REMAINING_COLOR>事件 - 动态时间剩余 HEX色号 [如：#RRGGBB] -  富文本颜色标签</DawnNewDay.Compatibility.ModernNotifications.Tokens.OCCASION_REMAINING_COLOR>
+
+</LanguageData>

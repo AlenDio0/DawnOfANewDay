@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+	<!-- Misc -->
+
+	<!-- INCOMPLETE -->
+	<!-- INCOMPLETE -->
+	<!-- INCOMPLETE -->
+
+	<!-- Header -->
+	<DawnNewDay.Header.Enabled>Включено</DawnNewDay.Header.Enabled>
+	
+	<DawnNewDay.Header.ScreenshotMode>Режим скриншота</DawnNewDay.Header.ScreenshotMode>
+
+	<!-- INCOMPLETE -->
+	<!-- INCOMPLETE -->
+	<!-- INCOMPLETE -->
+
+	<DawnNewDay.Header.ShowExample>Показать пример</DawnNewDay.Header.ShowExample>
+	<DawnNewDay.Header.ShowExampleMessage>Пример '{0}' будет показан при первой возможности.</DawnNewDay.Header.ShowExampleMessage>
+
+	<!-- Appearance Section -->
+	<DawnNewDay.Appearance.Title>Внешний вид</DawnNewDay.Appearance.Title>
+
+	<DawnNewDay.Appearance.ShowHighlight>Показывать подсветку</DawnNewDay.Appearance.ShowHighlight>
+	<DawnNewDay.Appearance.Scale>Масштаб</DawnNewDay.Appearance.Scale>
+	<DawnNewDay.Appearance.Offset>Смещение</DawnNewDay.Appearance.Offset>
+
+	<DawnNewDay.Appearance.OffsetPresets.Title>Пресеты смещения</DawnNewDay.Appearance.OffsetPresets.Title>
+
+	<DawnNewDay.Appearance.OffsetPresets.MiddleTop>(По центру, сверху) ↑</DawnNewDay.Appearance.OffsetPresets.MiddleTop>
+	<DawnNewDay.Appearance.OffsetPresets.MiddleBottom>(По центру, снизу) ↓</DawnNewDay.Appearance.OffsetPresets.MiddleBottom>
+	<DawnNewDay.Appearance.OffsetPresets.MiddleMiddle>(По центру, посередине) ▪</DawnNewDay.Appearance.OffsetPresets.MiddleMiddle>
+	<DawnNewDay.Appearance.OffsetPresets.LeftMiddle>(Слева, посередине) ←</DawnNewDay.Appearance.OffsetPresets.LeftMiddle>
+	<DawnNewDay.Appearance.OffsetPresets.RightMiddle>(Справа, посередине) →</DawnNewDay.Appearance.OffsetPresets.RightMiddle>
+	<DawnNewDay.Appearance.OffsetPresets.LeftTop>(Слева, сверху) ↖</DawnNewDay.Appearance.OffsetPresets.LeftTop>
+	<DawnNewDay.Appearance.OffsetPresets.RightTop>(Справа, сверху) ↗</DawnNewDay.Appearance.OffsetPresets.RightTop>
+	<DawnNewDay.Appearance.OffsetPresets.LeftBottom>(Слева, снизу) ↙</DawnNewDay.Appearance.OffsetPresets.LeftBottom>
+	<DawnNewDay.Appearance.OffsetPresets.RightBottom>(Справа, снизу) ↘</DawnNewDay.Appearance.OffsetPresets.RightBottom>
+	
+	<!-- Duration Section -->
+	<DawnNewDay.Duration.Title>Длительность</DawnNewDay.Duration.Title>
+
+	<DawnNewDay.Duration.Display>Общая длительность показа</DawnNewDay.Duration.Display>
+	<DawnNewDay.Duration.FadeIn>Длительность появления</DawnNewDay.Duration.FadeIn>
+	<DawnNewDay.Duration.FadeOut>Длительность исчезновения</DawnNewDay.Duration.FadeOut>
+
+	<!-- Overlay Widget Section -->
+
+	<!-- INCOMPLETE -->
+	<!-- INCOMPLETE -->
+	<!-- INCOMPLETE -->
+
+	<DawnNewDay.OverlayWidget.Text.Title>Текст</DawnNewDay.OverlayWidget.Text.Title>
+
+	<DawnNewDay.OverlayWidget.Text.DefaultFont>Игровой шрифт по умолчанию</DawnNewDay.OverlayWidget.Text.DefaultFont>
+	<DawnNewDay.OverlayWidget.Text.FontFamily>Выбрать семейство шрифта</DawnNewDay.OverlayWidget.Text.FontFamily>
+	<DawnNewDay.OverlayWidget.Text.FontSize>Размер шрифта</DawnNewDay.OverlayWidget.Text.FontSize>
+	<DawnNewDay.OverlayWidget.Text.Bold>Полужирный</DawnNewDay.OverlayWidget.Text.Bold>
+	<DawnNewDay.OverlayWidget.Text.Italic>Курсив</DawnNewDay.OverlayWidget.Text.Italic>
+	<DawnNewDay.OverlayWidget.Text.Color>Цвет текста</DawnNewDay.OverlayWidget.Text.Color>
+	<DawnNewDay.OverlayWidget.Text.OutlineThickness>Толщина контура</DawnNewDay.OverlayWidget.Text.OutlineThickness>
+	<DawnNewDay.OverlayWidget.Text.OutlineColor>Цвет контура</DawnNewDay.OverlayWidget.Text.OutlineColor>
+
+	<!-- INCOMPLETE -->
+	<!-- INCOMPLETE -->
+	<!-- INCOMPLETE -->
+
+	<DawnNewDay.OverlayWidget.Separator.WidthPercentage>Ширина линии</DawnNewDay.OverlayWidget.Separator.WidthPercentage>
+	<DawnNewDay.OverlayWidget.Separator.Thickness>Толщина линии</DawnNewDay.OverlayWidget.Separator.Thickness>
+	<DawnNewDay.OverlayWidget.Separator.Padding>Отступ линии</DawnNewDay.OverlayWidget.Separator.Padding>
+	<DawnNewDay.OverlayWidget.Separator.Color>Цвет линии</DawnNewDay.OverlayWidget.Separator.Color>
+
+	<!-- INCOMPLETE -->
+	<!-- INCOMPLETE -->
+	<!-- INCOMPLETE -->
+
+	<!-- Sound Section -->
+	<DawnNewDay.Sound.Title>Звук</DawnNewDay.Sound.Title>
+
+	<DawnNewDay.Sound.Enabled>Включено</DawnNewDay.Sound.Enabled>
+	<DawnNewDay.Sound.Choose>Выбрать звук</DawnNewDay.Sound.Choose>
+	<DawnNewDay.Sound.Volume>Громкость звука</DawnNewDay.Sound.Volume>
+	<DawnNewDay.Sound.Pitch>Высота звука</DawnNewDay.Sound.Pitch>
+
+	<!-- Extra Section -->
+	<DawnNewDay.Extra.Title>Дополнительно</DawnNewDay.Extra.Title>
+
+	<DawnNewDay.Extra.StartsAtZero>Начинать с нуля</DawnNewDay.Extra.StartsAtZero>
+
+	<!-- INCOMPLETE -->
+	<!-- INCOMPLETE -->
+	<!-- INCOMPLETE -->
+
+	<DawnNewDay.Extra.ShowEveryXDays>Показывать каждые X дней</DawnNewDay.Extra.ShowEveryXDays>
+
+	<!-- INCOMPLETE -->
+	<!-- INCOMPLETE -->
+	<!-- INCOMPLETE -->
+
+	<DawnNewDay.Extra.TriggerHour>Час срабатывания</DawnNewDay.Extra.TriggerHour>
+
+	<!-- INCOMPLETE -->
+	<!-- INCOMPLETE -->
+	<!-- INCOMPLETE -->
+
+	<!-- Compatibility Section -->
+	<DawnNewDay.Compatibility.Title>Совместимость</DawnNewDay.Compatibility.Title>
+
+	<DawnNewDay.Compatibility.ModIncompatibility>Этот мод в данный момент не активен или несовместим с текущей версией RimWorld или версией мода...</DawnNewDay.Compatibility.ModIncompatibility>
+
+</LanguageData>

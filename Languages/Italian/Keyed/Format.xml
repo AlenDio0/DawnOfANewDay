@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+	<!-- Format Section -->
+	<DawnNewDay.Format.TextFormat>Formattazione Testo</DawnNewDay.Format.TextFormat>
+	
+	<DawnNewDay.Format.UpperTextFormat>Formattazione Testo Superiore</DawnNewDay.Format.UpperTextFormat>
+	<DawnNewDay.Format.BottomTextFormat>Formattazione Testo Inferiore</DawnNewDay.Format.BottomTextFormat>
+	<DawnNewDay.Format.SubtitleTextFormat>Formattazione Testo Sottotitolo</DawnNewDay.Format.SubtitleTextFormat>
+
+	<DawnNewDay.Format.Presets.Title>Presets di Formattazione</DawnNewDay.Format.Presets.Title>
+
+	<!-- INCOMPLETE -->
+	<!-- INCOMPLETE -->
+	<!-- INCOMPLETE -->
+	
+	<DawnNewDay.Format.Tokens.Title>Tokens per Formattazione</DawnNewDay.Format.Tokens.Title>
+
+	<!-- INCOMPLETE -->
+	<!-- INCOMPLETE -->
+	<!-- INCOMPLETE -->
+	
+	<DawnNewDay.Format.RichText.Title>Consigli per Rich Text</DawnNewDay.Format.RichText.Title>
+
+	<!-- INCOMPLETE -->
+	<!-- INCOMPLETE -->
+	<!-- INCOMPLETE -->
+	
+</LanguageData>

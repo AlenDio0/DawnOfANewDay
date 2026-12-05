@@ -34,7 +34,7 @@ namespace DawnNewDay.Dialogs
 
         public override List<string> InitialValues => SoundNames;
 
-        public override string HeaderLabel => DawnTranslation.Label_Sound;
+        public override string HeaderLabel => DawnTranslation.Sound.Title;
 
         public override string DefaultValue => DawnData.DefaultSoundDefName;
     }

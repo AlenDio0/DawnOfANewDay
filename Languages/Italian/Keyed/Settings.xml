@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+	<!-- Misc -->
+	<DawnNewDay.Misc.Legacy>Legacy</DawnNewDay.Misc.Legacy>
+
+	<!-- Header -->
+	<DawnNewDay.Header.Enabled>Abilitato</DawnNewDay.Header.Enabled>
+	
+	<DawnNewDay.Header.ScreenshotMode>Screenshot Mode</DawnNewDay.Header.ScreenshotMode>
+	<DawnNewDay.Header.ScreenshotMode.Tooltip>Se abilitato, l'overlay verrà nascosto durante lo Screenshot Mode (F11)</DawnNewDay.Header.ScreenshotMode.Tooltip>
+	
+	<DawnNewDay.Header.ShowExample>Mostra esempio</DawnNewDay.Header.ShowExample>
+	<DawnNewDay.Header.ShowExampleMessage>L'esempio di '{0}' sarà eseguito nel prossimo tick possibile.</DawnNewDay.Header.ShowExampleMessage>
+
+	<!-- Appearance Section -->
+	<DawnNewDay.Appearance.Title>Aspetto</DawnNewDay.Appearance.Title>
+
+	<DawnNewDay.Appearance.ShowHighlight>Mostra in evidenza</DawnNewDay.Appearance.ShowHighlight>
+	<DawnNewDay.Appearance.Scale>Scala</DawnNewDay.Appearance.Scale>
+	<DawnNewDay.Appearance.Offset>Offset</DawnNewDay.Appearance.Offset>
+
+	<DawnNewDay.Appearance.OffsetPresets.Title>Offset Presets</DawnNewDay.Appearance.OffsetPresets.Title>
+
+	<DawnNewDay.Appearance.OffsetPresets.MiddleTop>(Centro, Sopra) ↑</DawnNewDay.Appearance.OffsetPresets.MiddleTop>
+	<DawnNewDay.Appearance.OffsetPresets.MiddleBottom>(Centro, Sotto) ↓</DawnNewDay.Appearance.OffsetPresets.MiddleBottom>
+	<DawnNewDay.Appearance.OffsetPresets.MiddleMiddle>(Centro, Centro) ▪</DawnNewDay.Appearance.OffsetPresets.MiddleMiddle>
+	<DawnNewDay.Appearance.OffsetPresets.LeftMiddle>(Sinistra, Centro) ←</DawnNewDay.Appearance.OffsetPresets.LeftMiddle>
+	<DawnNewDay.Appearance.OffsetPresets.RightMiddle>(Destra, Centro) →</DawnNewDay.Appearance.OffsetPresets.RightMiddle>
+	<DawnNewDay.Appearance.OffsetPresets.LeftTop>(Sinistra, Sopra) ↖</DawnNewDay.Appearance.OffsetPresets.LeftTop>
+	<DawnNewDay.Appearance.OffsetPresets.RightTop>(Right, Sopra) ↗</DawnNewDay.Appearance.OffsetPresets.RightTop>
+	<DawnNewDay.Appearance.OffsetPresets.LeftBottom>(Sinistra, Sotto) ↙</DawnNewDay.Appearance.OffsetPresets.LeftBottom>
+	<DawnNewDay.Appearance.OffsetPresets.RightBottom>(Destra, Sotto) ↘</DawnNewDay.Appearance.OffsetPresets.RightBottom>
+	
+	<!-- Duration Section -->
+	<DawnNewDay.Duration.Title>Durata</DawnNewDay.Duration.Title>
+
+	<DawnNewDay.Duration.Display>Durata Display Totale</DawnNewDay.Duration.Display>
+	<DawnNewDay.Duration.FadeIn>Durata Fade In</DawnNewDay.Duration.FadeIn>
+	<DawnNewDay.Duration.FadeOut>Durata Fade Out</DawnNewDay.Duration.FadeOut>
+
+	<!-- Overlay Widget Section -->
+	<DawnNewDay.OverlayWidget.Title>Overlay Widget</DawnNewDay.OverlayWidget.Title>
+
+	<DawnNewDay.OverlayWidget.TextAdded>Aggiunto con successo il testo negli Overlay Widgets.</DawnNewDay.OverlayWidget.TextAdded>
+	<DawnNewDay.OverlayWidget.BlankPreviewWarning>L'anteprima è vuota a causa dei tag condizionali</DawnNewDay.OverlayWidget.BlankPreviewWarning>
+
+	<DawnNewDay.OverlayWidget.ResetWarning>Conferma per resettare tutti i widget a default.</DawnNewDay.OverlayWidget.ResetWarning>
+	<DawnNewDay.OverlayWidget.DeleteWarning>Conferma per eliminare</DawnNewDay.OverlayWidget.DeleteWarning>
+
+	<DawnNewDay.OverlayWidget.Text.Title>Testo</DawnNewDay.OverlayWidget.Text.Title>
+
+	<DawnNewDay.OverlayWidget.Text.DefaultFont>Font predefinito di gioco</DawnNewDay.OverlayWidget.Text.DefaultFont>
+	<DawnNewDay.OverlayWidget.Text.FontFamily>Scegli il font</DawnNewDay.OverlayWidget.Text.FontFamily>
+	<DawnNewDay.OverlayWidget.Text.FontSize>Dimensione carattere</DawnNewDay.OverlayWidget.Text.FontSize>
+	<DawnNewDay.OverlayWidget.Text.Bold>Grassetto</DawnNewDay.OverlayWidget.Text.Bold>
+	<DawnNewDay.OverlayWidget.Text.Italic>Corsivo</DawnNewDay.OverlayWidget.Text.Italic>
+	<DawnNewDay.OverlayWidget.Text.Color>Colore Testo</DawnNewDay.OverlayWidget.Text.Color>
+	<DawnNewDay.OverlayWidget.Text.OutlineThickness>Spessore Contorno</DawnNewDay.OverlayWidget.Text.OutlineThickness>
+	<DawnNewDay.OverlayWidget.Text.OutlineColor>Colore Contorno</DawnNewDay.OverlayWidget.Text.OutlineColor>
+
+	<DawnNewDay.OverlayWidget.Separator.Title>Separatore</DawnNewDay.OverlayWidget.Separator.Title>
+
+	<DawnNewDay.OverlayWidget.Separator.WidthPercentage>Larghezza</DawnNewDay.OverlayWidget.Separator.WidthPercentage>
+	<DawnNewDay.OverlayWidget.Separator.Thickness>Spessore</DawnNewDay.OverlayWidget.Separator.Thickness>
+	<DawnNewDay.OverlayWidget.Separator.Padding>Spaziatura</DawnNewDay.OverlayWidget.Separator.Padding>
+	<DawnNewDay.OverlayWidget.Separator.Color>Colore</DawnNewDay.OverlayWidget.Separator.Color>
+
+	<DawnNewDay.OverlayWidget.Backup.Title>Backup dei Formati</DawnNewDay.OverlayWidget.Backup.Title>
+	<DawnNewDay.OverlayWidget.Backup.Description>Formattazione Rimosso {0} (Verrà eliminato dopo un restart...)</DawnNewDay.OverlayWidget.Backup.Description>
+	<DawnNewDay.OverlayWidget.Backup.Warning>Attenzione: Ci sono dei backup presenti che potrebbero essere ristorati. ({0} trovati)</DawnNewDay.OverlayWidget.Backup.Warning>
+
+	<!-- Sound Section -->
+	<DawnNewDay.Sound.Title>Suono</DawnNewDay.Sound.Title>
+
+	<DawnNewDay.Sound.Enabled>Abilita</DawnNewDay.Sound.Enabled>
+	<DawnNewDay.Sound.Choose>Scegli il suono</DawnNewDay.Sound.Choose>
+	<DawnNewDay.Sound.Volume>Volume Suono</DawnNewDay.Sound.Volume>
+	<DawnNewDay.Sound.Pitch>Pitch Suono</DawnNewDay.Sound.Pitch>
+
+	<!-- Extra Section -->
+	<DawnNewDay.Extra.Title>Extra</DawnNewDay.Extra.Title>
+
+	<DawnNewDay.Extra.StartsAtZero>Inizia a Zero</DawnNewDay.Extra.StartsAtZero>
+	<DawnNewDay.Extra.StartsAtZero.Tooltip>Se abilitato, il conteggio del giorno inizierà da 0 anziché 1</DawnNewDay.Extra.StartsAtZero.Tooltip>
+	
+	<DawnNewDay.Extra.ShowEveryXDays>Mostra ogni X giorni</DawnNewDay.Extra.ShowEveryXDays>
+	<DawnNewDay.Extra.ShowEveryXDays.Tooltip>Invece di mostrare l'overlay ogni giorno, può essere configurato per essere azionato ogni X giorni</DawnNewDay.Extra.ShowEveryXDays.Tooltip>
+	
+	<DawnNewDay.Extra.TriggerHour>Orario di Attivazione</DawnNewDay.Extra.TriggerHour>
+	<DawnNewDay.Extra.TriggerHour.Tooltip>Scegli a che orario viene azionato l'overlay (Default: 6h)</DawnNewDay.Extra.TriggerHour.Tooltip>
+	
+	<DawnNewDay.Extra.SilentFormatError>Errore Format silenzioso</DawnNewDay.Extra.SilentFormatError>
+	<DawnNewDay.Extra.SilentFormatError.Tooltip>Se abilitato, nel caso un token token ritorna errore, svuoterà il token piuttosto di mostrare il formato del token</DawnNewDay.Extra.SilentFormatError.Tooltip>
+
+	<!-- Compatibility Section -->
+	<DawnNewDay.Compatibility.Title>Compatibilità</DawnNewDay.Compatibility.Title>
+
+	<DawnNewDay.Compatibility.ModIncompatibility>Questa mod non è attualmente attiva oppure è incompatibile con questa versione di RimWorld o della Mod...</DawnNewDay.Compatibility.ModIncompatibility>
+
+</LanguageData>

@@ -58,7 +58,7 @@ namespace DawnNewDay
         {
             try
             {
-                listing.Label(DawnTranslation.Label_TextFormat);
+                listing.Label(DawnTranslation.Format.TextFormat);
                 Format = listing.TextEntry(Format, 3);
 
                 listing.Gap();
@@ -67,39 +67,39 @@ namespace DawnNewDay
                 float iconSize = hintsRect.height;
 
                 Rect formatHintsRect = new(hintsRect.position, new(iconSize, iconSize));
-                if (Widgets.ButtonImage(formatHintsRect.ContractedBy(4f), DawnData.CurlyBrackets))
+                if (Widgets.ButtonImage(formatHintsRect.ContractedBy(4f), DawnData.CurlyBrackets, true, DawnTranslation.Format.Tokens.Title))
                 {
-                    var hints = DawnTranslation.Hints_LabelFormat;
+                    var hints = DawnTranslation.Format.Tokens.Entries;
                     if (ModernNotifications.Present)
-                        hints.AddRange(DawnTranslation.Hints_MN_LabelFormat);
+                        hints.AddRange(DawnTranslation.Compatibility.ModernNotifications.Tokens.Entries);
 
-                    Find.WindowStack.Add(new Dialog_Hint(DawnTranslation.Label_LabelFormatHints, hints));
+                    Find.WindowStack.Add(new Dialog_Hint(DawnTranslation.Format.Tokens.Title, hints));
                 }
 
                 Rect richHintsRect = new(formatHintsRect.xMax + (iconSize / 2f), hintsRect.y, iconSize, iconSize);
-                if (Widgets.ButtonImage(richHintsRect.ContractedBy(4f), DawnData.AngleBrackets))
-                    Find.WindowStack.Add(new Dialog_Hint(DawnTranslation.Label_RichTextHints, DawnTranslation.Hints_RichText));
+                if (Widgets.ButtonImage(richHintsRect.ContractedBy(4f), DawnData.AngleBrackets, true, DawnTranslation.Format.RichText.Title))
+                    Find.WindowStack.Add(new Dialog_Hint(DawnTranslation.Format.RichText.Title, DawnTranslation.Format.RichText.Entries));
 
                 Rect presetsRect = new(richHintsRect.xMax + (iconSize / 2f), hintsRect.y, iconSize, iconSize);
-                if (Widgets.ButtonImage(presetsRect.ContractedBy(4f), DawnData.SquareBrackets))
+                if (Widgets.ButtonImage(presetsRect.ContractedBy(4f), DawnData.SquareBrackets, true, DawnTranslation.Format.Presets.Title))
                 {
-                    var presets = DawnTranslation.Hints_LabelFormatPresets;
+                    var presets = DawnTranslation.Format.Presets.Entries;
                     if (ModernNotifications.Present)
-                        presets.AddRange(DawnTranslation.Hints_MN_LabelFormatPresets);
+                        presets.AddRange(DawnTranslation.Compatibility.ModernNotifications.Presets.Entries);
 
-                    Find.WindowStack.Add(new Dialog_Hint(DawnTranslation.Label_LabelFormatPresets, presets));
+                    Find.WindowStack.Add(new Dialog_Hint(DawnTranslation.Format.Presets.Title, presets));
                 }
 
                 listing.Gap(24f);
 
-                if (listing.ButtonText($"{DawnTranslation.Label_FontFamily} ({FontFamilyName.Fallback(DawnTranslation.Label_DefaultFont)})"))
+                if (listing.ButtonText($"{DawnTranslation.OverlayWidget.Text.FontFamily} ({FontFamilyName.Fallback(DawnTranslation.OverlayWidget.Text.DefaultFont)})"))
                 {
                     Find.WindowStack.Add(new Dialog_ChooseFontFamily(fontName =>
                     {
                         if (FontFamilyName == fontName)
                             return;
 
-                        FontFamilyName = fontName != DawnTranslation.Label_DefaultFont ? fontName : "";
+                        FontFamilyName = fontName != DawnTranslation.OverlayWidget.Text.DefaultFont ? fontName : "";
                         UpdateFontFamily();
                     }, FontFamilyName));
                 }
@@ -111,14 +111,14 @@ namespace DawnNewDay
                     Find.WindowStack.Add(anchorModes);
                 }
 
-                FontSize = Mathf.CeilToInt(listing.SliderLabeled($"{DawnTranslation.Label_FontSize} ({FontSize})", FontSize, 0f, 256f, 0.35f));
-                OutlineThickness = SettingsHelper.SnapToStep(listing.SliderLabeled($"{DawnTranslation.Label_OutlineThickness} ({OutlineThickness})", OutlineThickness, 0f, 1.5f, 0.35f), 0.25f);
+                FontSize = Mathf.CeilToInt(listing.SliderLabeled($"{DawnTranslation.OverlayWidget.Text.FontSize} ({FontSize})", FontSize, 0f, 256f, 0.35f));
+                OutlineThickness = SettingsHelper.SnapToStep(listing.SliderLabeled($"{DawnTranslation.OverlayWidget.Text.OutlineThickness} ({OutlineThickness})", OutlineThickness, 0f, 1.5f, 0.35f), 0.25f);
 
-                listing.CheckboxLabeled(DawnTranslation.Label_Bold, ref Bold);
-                listing.CheckboxLabeled(DawnTranslation.Label_Italic, ref Italic);
+                listing.CheckboxLabeled(DawnTranslation.OverlayWidget.Text.Bold, ref Bold);
+                listing.CheckboxLabeled(DawnTranslation.OverlayWidget.Text.Italic, ref Italic);
 
-                listing.LabeledRadioColorPresets(ref TextColor, DawnTranslation.Label_TextColor);
-                listing.LabeledRadioColorPresets(ref OutlineColor, DawnTranslation.Label_OutlineColor);
+                listing.LabeledRadioColorPresets(ref TextColor, DawnTranslation.OverlayWidget.Text.Color);
+                listing.LabeledRadioColorPresets(ref OutlineColor, DawnTranslation.OverlayWidget.Text.OutlineColor);
 
                 ApplyToGUIStyle(scale);
             }
