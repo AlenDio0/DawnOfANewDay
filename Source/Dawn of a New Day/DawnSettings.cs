@@ -41,6 +41,7 @@ namespace DawnNewDay
 
         public float Scale = DawnDefault.Scale;
         public Vector2 Offset = DawnDefault.Offset;
+        public Vector2 FinalOffset => Offset * new Vector2(UI.screenWidth, UI.screenHeight);
 
         #endregion
 
@@ -233,12 +234,12 @@ namespace DawnNewDay
             if (listing.ButtonText(DawnTranslation.Appearance.OffsetPresets.Title))
             {
                 var offsetPresets = SettingsHelper.CreateFloatMenu(DawnTranslation.Appearance.OffsetPresets.Options, item => new(item.Name, () =>
-                    Offset = new Vector2(UI.screenWidth, UI.screenHeight) * item.Preset));
+                    Offset = item.Preset));
                 Find.WindowStack.Add(offsetPresets);
             }
 
-            Offset.x = Mathf.Ceil(listing.SliderLabeled($"{DawnTranslation.Appearance.Offset} X ({Offset.x} px)", Offset.x, 0f, UI.screenWidth, 0.25f));
-            Offset.y = Mathf.Ceil(listing.SliderLabeled($"{DawnTranslation.Appearance.Offset} Y ({Offset.y} px)", Offset.y, 0f, UI.screenHeight, 0.25f));
+            Offset.x = SettingsHelper.SnapToStep(listing.SliderLabeled($"{DawnTranslation.Appearance.Offset} X ({Offset.x.ToStringPercent()})", Offset.x, 0f, 1f, 0.25f), 0.01f);
+            Offset.y = SettingsHelper.SnapToStep(listing.SliderLabeled($"{DawnTranslation.Appearance.Offset} Y ({Offset.y.ToStringPercent()})", Offset.y, 0f, 1f, 0.25f), 0.01f);
         }
 
         private void ShowDurationSection(Listing_Standard listing)
@@ -559,7 +560,7 @@ namespace DawnNewDay
                 Scribe_Values.Look(ref ShowHighlight, "ShowHighlight", DawnDefault.ShowHighlight);
 
                 Scribe_Values.Look(ref Scale, "TextScale", DawnDefault.Scale);
-                Scribe_Values.Look(ref Offset, "Offset", DawnDefault.Offset);
+                Scribe_Values.Look(ref Offset, "OffsetPercentage", DawnDefault.Offset);
 
                 #endregion
 

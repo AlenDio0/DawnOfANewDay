@@ -236,7 +236,7 @@ namespace DawnNewDay
             float totalHeight = tempCachedRects.Sum(cached => cached.Rect.height);
 
             m_CachedOverlayRect.size = new(maxWidth, totalHeight);
-            m_CachedOverlayRect.position = settings.Offset - (m_CachedOverlayRect.size / 2f);
+            m_CachedOverlayRect.position = settings.FinalOffset - (m_CachedOverlayRect.size / 2f);
 
             for (int i = 0; i < tempCachedRects.Count; i++)
             {
