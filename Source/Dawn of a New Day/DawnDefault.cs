@@ -16,16 +16,16 @@ namespace DawnNewDay
 
         #region Appearance Section
 
-        public readonly static bool ShowHighlight = true;
+        public readonly static bool ShowHighlight = false;
 
-        public readonly static float Scale = 2f;
-        public readonly static Vector2 Offset = new Vector2(UI.screenWidth, UI.screenHeight) / 2f;
+        public readonly static float Scale = 1.75f;
+        public readonly static Vector2 Offset = new(0.5f, 0.2f);
 
         #endregion
 
         #region Duration Section
 
-        public readonly static float DisplayDurationSeconds = 8f;
+        public readonly static float DisplayDurationSeconds = 6f;
         public readonly static float FadeInDurationSeconds = 1f;
         public readonly static float FadeOutDurationSeconds = 2f;
 

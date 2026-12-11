@@ -1,5 +1,4 @@
-[i][b]Mod Version:[/b] v2.0.2[/i]
-[i]Showcase video is outdated[/i]
+[i][b]Mod Version:[/b] v2.1.0[/i]
 
 Adds a customizable header overlay that displays at the start of the day.
 

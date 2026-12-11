@@ -225,7 +225,7 @@ namespace DawnNewDay
                     { "<ifnotempty=CONTENT_HERE>TEXT_HERE</ifnotempty>", DawnTranslate("Format.RichText.IfNotEmpty") },
                     { "<ifempty=CONTENT_HERE>TEXT_HERE</ifempty>", DawnTranslate("Format.RichText.IfEmpty") },
 
-                    { "<if=CONTENT_HERE>TEXT_HERE</ifempty>", DawnTranslate("Format.RichText.If") },
+                    { "<if=CONTENT_HERE>TEXT_HERE</if>", DawnTranslate("Format.RichText.If") },
                 };
             }
         }

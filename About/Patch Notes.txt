@@ -1,5 +1,11 @@
 # Patch Notes
 
+v2.1.0
+- Updated Offset behaviour
+  + Instead of fixed pixel offset changed to a screen-relative percentage offset (due to https://youtu.be/Szo5cw23pjI?si=eVsOiHi5_3SSoZ7B&t=923).
+- Changed DawnDefault values.
+- Fixed rich text tag <if> typo in hints.
+
 v2.0.2
 - Added tooltips into the settings for user comfort.
 - Fixed outline thickness artifacts (capped to 1.5).

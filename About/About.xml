@@ -19,11 +19,10 @@ NOTE: If you want to contribute, check the mod description from Steam Workshop.
 - Modern Notifications: Added formats and texts for Reminders and Occasions.
 
 &lt;color=orange&gt;&lt;b&gt;Latest Patch&lt;/b&gt;&lt;/color&gt;
-# v2.0.2
-- Added tooltips into the settings for user comfort.
-- Fixed outline thickness artifacts (capped to 1.5).
-- Fixed typo in format token.
-- Refactored translations and keys.
+# v2.1.0
+- Updated Offset behaviour
+- Changed DawnDefault values.
+- Fixed rich text tag if typo in hints.
 
 &lt;i&gt;Can be safely added or removed from existing saves at any time.&lt;/i&gt;
 	</description>
@@ -39,5 +38,5 @@ NOTE: If you want to contribute, check the mod description from Steam Workshop.
 			<steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
 		</li>
 	</modDependencies>
-	<modVersion IgnoreIfNoMatchingField="True">2.0.2</modVersion>
+	<modVersion IgnoreIfNoMatchingField="True">2.1.0</modVersion>
 </ModMetaData>
